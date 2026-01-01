@@ -143,7 +143,7 @@ nom_du_projet/
 ## Contenu du Wiki
 
 ### Documentation en français
-- [[Demarrage_fr|Démarrage]] - Premiers pas avec PyGameMaker
+- [Démarrage](Demarrage_fr) - Premiers pas avec PyGameMaker
 - [[Premier_Jeu_fr|Créer votre premier jeu]] - Tutoriel pas à pas
 - [[Editeur_Objets_fr|Éditeur d'objets]] - Travailler avec les objets
 - [[Editeur_Salles_fr|Éditeur de salles]] - Concevoir des niveaux
