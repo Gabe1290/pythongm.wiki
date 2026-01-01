@@ -92,14 +92,14 @@ Níveis do jogo onde você coloca instâncias de objetos, define fundos e delimi
 ## Conteúdo do Wiki
 
 ### Documentação em português
-- [[Comecar-pt|Primeiros passos]] - Primeiros passos com PyGameMaker
-- [[Primeiro-Jogo-pt|Crie seu primeiro jogo]] - Tutorial passo a passo
-- [[Editor-Objetos-pt|Editor de objetos]] - Trabalhando com objetos do jogo
-- [[Editor-Salas-pt|Editor de salas]] - Projetando níveis
-- [[Eventos-e-Acoes-pt|Eventos e ações]] - Referência de lógica do jogo
-- [[Programacao-Visual-pt|Programação visual]] - Usando blocos Blockly
-- [[Exportar-Jogos-pt|Exportar jogos]] - Compilar para diferentes plataformas
-- [[FAQ-pt|FAQ]] - Perguntas frequentes
+- [[Comecar_pt|Primeiros passos]] - Primeiros passos com PyGameMaker
+- [[Primeiro_Jogo_pt|Crie seu primeiro jogo]] - Tutorial passo a passo
+- [[Editor_Objetos_pt|Editor de objetos]] - Trabalhando com objetos do jogo
+- [[Editor_Salas_pt|Editor de salas]] - Projetando níveis
+- [[Eventos_e_Acoes_pt|Eventos e ações]] - Referência de lógica do jogo
+- [[Programacao_Visual_pt|Programação visual]] - Usando blocos Blockly
+- [[Exportar_Jogos_pt|Exportar jogos]] - Compilar para diferentes plataformas
+- [[FAQ_pt|FAQ]] - Perguntas frequentes
 
 ---
 

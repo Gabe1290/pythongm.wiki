@@ -143,14 +143,14 @@ ime_projekta/
 ## Vsebina Wiki
 
 ### Slovenska dokumentacija
-- [[Zacetek-sl|Začetek]] - Prvi koraki s PyGameMaker
-- [[Prva-Igra-sl|Ustvarite svojo prvo igro]] - Vodič po korakih
-- [[Urejevalnik-Objektov-sl|Urejevalnik objektov]] - Delo z igralnimi objekti
-- [[Urejevalnik-Sob-sl|Urejevalnik sob]] - Oblikovanje nivojev
-- [[Dogodki-in-Akcije-sl|Dogodki in akcije]] - Referenca igralne logike
-- [[Vizualno-Programiranje-sl|Vizualno programiranje]] - Uporaba blokov Blockly
-- [[Izvoz-Iger-sl|Izvoz iger]] - Prevajanje za različne platforme
-- [[FAQ-sl|FAQ]] - Pogosto zastavljena vprašanja
+- [[Zacetek_sl|Začetek]] - Prvi koraki s PyGameMaker
+- [[Prva_Igra_sl|Ustvarite svojo prvo igro]] - Vodič po korakih
+- [[Urejevalnik_Objektov_sl|Urejevalnik objektov]] - Delo z igralnimi objekti
+- [[Urejevalnik_Sob_sl|Urejevalnik sob]] - Oblikovanje nivojev
+- [[Dogodki_in_Akcije_sl|Dogodki in akcije]] - Referenca igralne logike
+- [[Vizualno_Programiranje_sl|Vizualno programiranje]] - Uporaba blokov Blockly
+- [[Izvoz_Iger_sl|Izvoz iger]] - Prevajanje za različne platforme
+- [[FAQ_sl|FAQ]] - Pogosto zastavljena vprašanja
 
 ---
 

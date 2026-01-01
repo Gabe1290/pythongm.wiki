@@ -152,16 +152,6 @@ project_name/
 - [[Exporting-Games]] - Build for different platforms
 - [[FAQ]] - Frequently asked questions
 
-### Other Languages
-- [[Home_fr|Documentation en Français]]
-- [[Home_de|Dokumentation auf Deutsch]]
-- [[Home_it|Documentazione in Italiano]]
-- [[Home_es|Documentación en Español]]
-- [[Home_pt|Documentação em Português]]
-- [[Home_sl|Dokumentacija v slovenščini]]
-- [[Home_uk|Документація українською]]
-- [[Home_ru|Документация на русском]]
-
 ---
 
 ## Contributing

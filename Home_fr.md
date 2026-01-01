@@ -143,14 +143,14 @@ nom_du_projet/
 ## Contenu du Wiki
 
 ### Documentation en français
-- [[Demarrage-fr|Démarrage]] - Premiers pas avec PyGameMaker
-- [[Premier-Jeu-fr|Créer votre premier jeu]] - Tutoriel pas à pas
-- [[Editeur-Objets-fr|Éditeur d'objets]] - Travailler avec les objets
-- [[Editeur-Salles-fr|Éditeur de salles]] - Concevoir des niveaux
-- [[Evenements-Actions-fr|Événements et actions]] - Référence de la logique de jeu
-- [[Programmation-Visuelle-fr|Programmation visuelle]] - Utiliser les blocs Blockly
-- [[Exportation-fr|Exporter vos jeux]] - Compiler pour différentes plateformes
-- [[FAQ-fr|FAQ]] - Questions fréquemment posées
+- [[Demarrage_fr|Démarrage]] - Premiers pas avec PyGameMaker
+- [[Premier-Jeu_fr|Créer votre premier jeu]] - Tutoriel pas à pas
+- [[Editeur-Objets_fr|Éditeur d'objets]] - Travailler avec les objets
+- [[Editeur-Salles_fr|Éditeur de salles]] - Concevoir des niveaux
+- [[Evenements-Actions_fr|Événements et actions]] - Référence de la logique de jeu
+- [[Programmation-Visuelle_fr|Programmation visuelle]] - Utiliser les blocs Blockly
+- [[Exportation_fr|Exporter vos jeux]] - Compiler pour différentes plateformes
+- [[FAQ_fr|FAQ]] - Questions fréquemment posées
 
 ---
 
