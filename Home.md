@@ -1,5 +1,11 @@
 # PyGameMaker IDE
 
+> **Select your language / Choisissez votre langue / Wählen Sie Ihre Sprache:**
+>
+> [English](Home) | [Français](Home‐fr) | [Deutsch](Home‐de) | [Italiano](Home‐it) | [Español](Home‐es) | [Português](Home‐pt) | [Українська](Home‐uk) | [Русский](Home‐ru) | [中文](Home‐zh) | [日本語](Home‐ja)
+
+---
+
 **A visual game development environment inspired by GameMaker 7.0**
 
 PyGameMaker is an open-source IDE that makes 2D game creation accessible through visual block-based programming (Google Blockly) and an event-action system. Create games without deep programming knowledge, then export them to Windows, Linux, HTML5, or mobile platforms.
@@ -30,8 +36,8 @@ PyGameMaker is an open-source IDE that makes 2D game creation accessible through
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/pygm2.git
-   cd pygm2
+   git clone https://github.com/Gabe1290/pythongm.git
+   cd pythongm
    ```
 
 2. Create a virtual environment (recommended):
@@ -119,33 +125,38 @@ Cross-platform apps for mobile (iOS/Android) and desktop via Buildozer.
 ## Project Structure
 
 ```
-pygm2/
-├── core/           # IDE core systems
-├── editors/        # Object and room editors
-├── dialogs/        # UI dialogs
-├── widgets/        # UI components
-├── export/         # Platform exporters
-├── runtime/        # Game engine
-├── events/         # Event/action definitions
-├── plugins/        # Extensible actions
-├── translations/   # Language files
-└── docs/           # Documentation
+project_name/
+├── project.json      # Project configuration
+├── backgrounds/      # Background images and metadata
+├── data/             # Custom data files
+├── fonts/            # Font definitions
+├── objects/          # Object definitions (JSON)
+├── rooms/            # Room layouts (JSON)
+├── scripts/          # Custom scripts
+├── sounds/           # Audio files and metadata
+├── sprites/          # Sprite images and metadata
+└── thumbnails/       # Generated asset thumbnails
 ```
 
 ---
 
 ## Wiki Contents
 
-- [[Getting Started]] - First steps with PyGameMaker
-- [[Creating Your First Game]] - Tutorial walkthrough
-- [[Object Editor]] - Working with game objects
-- [[Room Editor]] - Designing levels
-- [[Events and Actions]] - Game logic reference
-- [[Visual Programming]] - Using Blockly blocks
-- [[Exporting Games]] - Build for different platforms
-- [[Plugin Development]] - Extend PyGameMaker
-- [[Translation Guide]] - Contribute translations
+### English Documentation
+- [[Getting-Started]] - First steps with PyGameMaker
+- [[Creating-Your-First-Game]] - Tutorial walkthrough
+- [[Object-Editor]] - Working with game objects
+- [[Room-Editor]] - Designing levels
+- [[Events-and-Actions]] - Game logic reference
+- [[Visual-Programming]] - Using Blockly blocks
+- [[Exporting-Games]] - Build for different platforms
 - [[FAQ]] - Frequently asked questions
+
+### Other Languages
+- [[Home-fr|Documentation en Français]]
+- [[Home-de|Dokumentation auf Deutsch]]
+- [[Home-it|Documentazione in Italiano]]
+- [[Home-uk|Документація українською]]
 
 ---
 
@@ -169,6 +180,6 @@ Copyright (c) 2024-2025 Gabriel Thullen
 
 ## Links
 
-- [GitHub Repository](https://github.com/YOUR_USERNAME/pygm2)
-- [Issue Tracker](https://github.com/YOUR_USERNAME/pygm2/issues)
-- [Releases](https://github.com/YOUR_USERNAME/pygm2/releases)
+- [GitHub Repository](https://github.com/Gabe1290/pythongm)
+- [Issue Tracker](https://github.com/Gabe1290/pythongm/issues)
+- [Releases](https://github.com/Gabe1290/pythongm/releases)
