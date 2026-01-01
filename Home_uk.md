@@ -2,7 +2,7 @@
 
 > **Оберіть мову:**
 >
-> [English](Home) | [Français](Home-fr) | [Deutsch](Home-de) | [Italiano](Home-it) | [Español](Home-es) | [Português](Home-pt) | [Українська](Home-uk) | [Русский](Home-ru) | [中文](Home-zh) | [日本語](Home-ja)
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Українська](Home_uk) | [Русский](Home_ru) | [中文](Home_zh) | [日本語](Home_ja)
 
 ---
 
