@@ -143,14 +143,14 @@ nome_progetto/
 ## Contenuto del Wiki
 
 ### Documentazione in italiano
-- [[Iniziare_it|Per iniziare]] - Primi passi con PyGameMaker
-- [[Primo_Gioco_it|Crea il tuo primo gioco]] - Tutorial passo-passo
-- [[Editor_Oggetti_it|Editor oggetti]] - Lavorare con gli oggetti di gioco
-- [[Editor_Stanze_it|Editor stanze]] - Progettare livelli
-- [[Eventi_e_Azioni_it|Eventi e azioni]] - Riferimento della logica di gioco
-- [[Programmazione_Visuale_it|Programmazione visuale]] - Usare i blocchi Blockly
-- [[Esportare_Giochi_it|Esportare giochi]] - Compilare per diverse piattaforme
-- [[FAQ_it|FAQ]] - Domande frequenti
+- [Per iniziare](Iniziare_it) - Primi passi con PyGameMaker
+- [Crea il tuo primo gioco](Primo_Gioco_it) - Tutorial passo-passo
+- [Editor oggetti](Editor_Oggetti_it) - Lavorare con gli oggetti di gioco
+- [Editor stanze](Editor_Stanze_it) - Progettare livelli
+- [Eventi e azioni](Eventi_e_Azioni_it) - Riferimento della logica di gioco
+- [Programmazione visuale](Programmazione_Visuale_it) - Usare i blocchi Blockly
+- [Esportare giochi](Esportare_Giochi_it) - Compilare per diverse piattaforme
+- [FAQ](FAQ_it) - Domande frequenti
 
 ---
 

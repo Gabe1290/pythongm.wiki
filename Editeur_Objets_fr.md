@@ -1,5 +1,9 @@
 # Editeur d'objets
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Retour a l'accueil](Home_fr)
 
 Les objets sont les elements de base de votre jeu. Ils representent tout, des joueurs aux ennemis, des collectibles aux elements d'interface.

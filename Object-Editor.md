@@ -1,5 +1,9 @@
 # Object Editor
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Back to Home](Home)
 
 Objects are the core building blocks of your game. They represent everything from players and enemies to collectibles and UI elements.

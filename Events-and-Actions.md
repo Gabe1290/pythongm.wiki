@@ -1,5 +1,9 @@
 # Events and Actions
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Back to Home](Home)
 
 This is a complete reference of all events and actions available in PyGameMaker.

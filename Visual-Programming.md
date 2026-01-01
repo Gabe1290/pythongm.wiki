@@ -1,5 +1,9 @@
 # Visual Programming
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Back to Home](Home)
 
 PyGameMaker includes Google Blockly for visual, drag-and-drop programming. Build game logic by connecting blocks instead of writing code.

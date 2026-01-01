@@ -1,5 +1,9 @@
 # Objekt-Editor
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Zuruck zur Startseite](Home_de)
 
 Der Objekt-Editor ist das zentrale Werkzeug zur Definition des Verhaltens von Spielelementen.

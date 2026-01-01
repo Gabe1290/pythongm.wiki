@@ -1,5 +1,9 @@
 # Eventi e Azioni
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Torna alla Home](Home_it)
 
 Eventi e Azioni formano il cuore della logica di gioco in pyGM.

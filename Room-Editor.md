@@ -1,5 +1,9 @@
 # Room Editor
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Back to Home](Home)
 
 Rooms are the levels, screens, or scenes in your game. The Room Editor lets you design these spaces by placing objects, setting backgrounds, and configuring room properties.

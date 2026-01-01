@@ -1,5 +1,9 @@
 # Creating Your First Game
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Back to Home](Home)
 
 In this tutorial, we'll create a simple "Catch the Stars" game where a player moves to collect falling stars.

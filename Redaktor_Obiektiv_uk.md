@@ -1,5 +1,9 @@
 # Редактор об'єктів
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Повернутися на головну](Home_uk)
 
 Редактор об'єктів є центральним інструментом для визначення поведінки ігрових елементів.

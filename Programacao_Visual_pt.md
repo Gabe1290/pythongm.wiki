@@ -1,5 +1,9 @@
 # Programacao Visual
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Voltar ao Inicio](Home_pt)
 
 O pyGM oferece um sistema de programacao visual para o desenvolvimento de jogos facil sem codigo.

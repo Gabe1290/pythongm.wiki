@@ -1,5 +1,9 @@
 # Editeur de salles
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Retour a l'accueil](Home_fr)
 
 Les salles sont les niveaux, ecrans ou scenes de votre jeu. L'editeur de salles vous permet de concevoir ces espaces en placant des objets et en configurant les arriere-plans.

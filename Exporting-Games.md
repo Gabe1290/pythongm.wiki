@@ -1,5 +1,9 @@
 # Exporting Games
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Back to Home](Home)
 
 PyGameMaker can export your game to multiple platforms. This guide covers each export option and how to use them.

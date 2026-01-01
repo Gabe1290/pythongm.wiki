@@ -1,5 +1,9 @@
 # Vizualno programiranje
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Nazaj na zacetno stran](Home_sl)
 
 pyGM ponuja sistem vizualnega programiranja za enostaven razvoj iger brez kode.

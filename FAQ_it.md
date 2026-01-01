@@ -1,5 +1,9 @@
 # Domande Frequenti (FAQ)
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Torna alla Home](Home_it)
 
 Risposte alle domande comuni su pyGM.

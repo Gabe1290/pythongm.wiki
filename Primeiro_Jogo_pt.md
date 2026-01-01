@@ -1,5 +1,9 @@
 # Criar o seu primeiro jogo
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Voltar ao Inicio](Home_pt)
 
 Neste guia vai criar um jogo simples para aprender os conceitos basicos do pyGM.

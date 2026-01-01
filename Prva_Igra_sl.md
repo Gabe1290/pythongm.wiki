@@ -1,5 +1,9 @@
 # Ustvarite svojo prvo igro
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Nazaj na zacetno stran](Home_sl)
 
 V tem vodichu boste ustvarili preprosto igro za ucenje osnov pyGM.

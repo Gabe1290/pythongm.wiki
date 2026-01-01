@@ -1,5 +1,9 @@
 # Iniziare
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Torna alla Home](Home_it)
 
 Benvenuto in pyGM! Questa guida ti aiutera a iniziare con lo sviluppo di giochi.

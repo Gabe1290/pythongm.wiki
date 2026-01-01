@@ -1,5 +1,9 @@
 # Начало работы
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Вернуться на главную](Home_ru)
 
 Добро пожаловать в pyGM! Это руководство поможет вам начать разработку игр.

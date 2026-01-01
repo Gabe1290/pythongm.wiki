@@ -1,5 +1,9 @@
 # Editor de Salas
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 [Volver al Inicio](Home_es)
 
 El Editor de Salas permite crear y disenar los niveles del juego.

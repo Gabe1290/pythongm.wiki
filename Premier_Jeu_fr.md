@@ -1,5 +1,9 @@
 # Creer votre premier jeu
 
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
+
+---
+
 > [Retour a l'accueil](Home_fr)
 
 Dans ce tutoriel, nous allons creer un jeu simple "Attrape les etoiles" ou un joueur se deplace pour collecter des etoiles qui tombent.
