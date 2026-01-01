@@ -2,7 +2,7 @@
 
 > **Select your language / Choisissez votre langue / Wählen Sie Ihre Sprache:**
 >
-> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Українська](Home_uk) | [Русский](Home_ru) | [中文](Home_zh) | [日本語](Home_ja)
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
 
 ---
 
@@ -20,7 +20,7 @@ PyGameMaker is an open-source IDE that makes 2D game creation accessible through
 | **Event-Action System** | GameMaker 7.0 compatible event-driven logic |
 | **Multi-Platform Export** | Windows EXE, HTML5, Linux, Kivy (mobile/desktop) |
 | **Asset Management** | Sprites, sounds, backgrounds, fonts, and rooms |
-| **Multi-Language UI** | English, French, German, Italian, Spanish, Portuguese, Russian, Chinese, Ukrainian, Japanese |
+| **Multi-Language UI** | English, French, German, Italian, Spanish, Portuguese, Slovenian, Ukrainian, Russian |
 | **Extensible** | Plugin system for custom events and actions |
 
 ---
@@ -156,7 +156,11 @@ project_name/
 - [[Home_fr|Documentation en Français]]
 - [[Home_de|Dokumentation auf Deutsch]]
 - [[Home_it|Documentazione in Italiano]]
+- [[Home_es|Documentación en Español]]
+- [[Home_pt|Documentação em Português]]
+- [[Home_sl|Dokumentacija v slovenščini]]
 - [[Home_uk|Документація українською]]
+- [[Home_ru|Документация на русском]]
 
 ---
 

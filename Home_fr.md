@@ -2,7 +2,7 @@
 
 > **Choisissez votre langue:**
 >
-> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Українська](Home_uk) | [Русский](Home_ru) | [中文](Home_zh) | [日本語](Home_ja)
+> [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
 
 ---
 
@@ -20,7 +20,7 @@ PyGameMaker est un IDE open-source qui rend la création de jeux 2D accessible g
 | **Système événement-action** | Logique événementielle compatible GameMaker 7.0 |
 | **Export multi-plateforme** | Windows EXE, HTML5, Linux, Kivy (mobile/bureau) |
 | **Gestion des ressources** | Sprites, sons, arrière-plans, polices et salles |
-| **Interface multilingue** | Anglais, français, allemand, italien, espagnol, portugais, russe, chinois, ukrainien, japonais |
+| **Interface multilingue** | Anglais, français, allemand, italien, espagnol, portugais, slovène, ukrainien, russe |
 | **Extensible** | Système de plugins pour événements et actions personnalisés |
 
 ---
