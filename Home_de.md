@@ -1,14 +1,30 @@
 # PyGameMaker IDE
 
-> **Wählen Sie Ihre Sprache:**
+> **Select your language / Choisissez votre langue / Wählen Sie Ihre Sprache:**
 >
 > [English](Home) | [Français](Home_fr) | [Deutsch](Home_de) | [Italiano](Home_it) | [Español](Home_es) | [Português](Home_pt) | [Slovenščina](Home_sl) | [Українська](Home_uk) | [Русский](Home_ru)
 
 ---
 
-**Eine visuelle Spieleentwicklungsumgebung inspiriert von GameMaker 7.0**
+**Eine visuelle Spielentwicklungsumgebung inspiriert von GameMaker 7.0**
 
-PyGameMaker ist eine Open-Source-IDE, die die Erstellung von 2D-Spielen durch visuelle blockbasierte Programmierung (Google Blockly) und ein Event-Action-System zugänglich macht. Erstellen Sie Spiele ohne tiefgreifende Programmierkenntnisse und exportieren Sie sie dann für Windows, Linux, HTML5 oder mobile Plattformen.
+PyGameMaker ist eine Open-Source-IDE, die die 2D-Spieleerstellung durch visuelle blockbasierte Programmierung (Google Blockly) und ein Ereignis-Aktions-System zugänglich macht. Erstellen Sie Spiele ohne tiefe Programmierkenntnisse und exportieren Sie sie dann nach Windows, Linux, HTML5 oder mobile Plattformen.
+
+---
+
+## Wählen Sie Ihr Können
+
+PyGameMaker verwendet **Voreinstellungen**, um zu steuern, welche Ereignisse und Aktionen verfügbar sind. Dies hilft Anfängern, sich auf wesentliche Funktionen zu konzentrieren, während erfahrene Benutzer auf das vollständige Toolset zugreifen können.
+
+| Voreinstellung | Geeignet Für | Funktionen |
+|----------------|--------------|------------|
+| [**Anfänger**](Beginner-Preset_de) | Neu in der Spieleentwicklung | 4 Ereignisse, 17 Aktionen - Bewegung, Kollisionen, Punktzahl, Räume |
+| [**Fortgeschritten**](Intermediate-Preset_de) | Einige Erfahrung | +4 Ereignisse, +12 Aktionen - Leben, Gesundheit, Sound, Alarme, Zeichnen |
+| **Experte** | Erfahrene Benutzer | Alle 40+ Ereignisse und Aktionen verfügbar |
+
+**Neue Benutzer:** Beginnen Sie mit der [Anfänger-Voreinstellung](Beginner-Preset_de), um die Grundlagen zu lernen, ohne überfordert zu werden.
+
+Siehe den [Voreinstellungs-Leitfaden](Preset-Guide_de) für einen vollständigen Überblick über das Voreinstellungssystem.
 
 ---
 
@@ -16,12 +32,13 @@ PyGameMaker ist eine Open-Source-IDE, die die Erstellung von 2D-Spielen durch vi
 
 | Funktion | Beschreibung |
 |----------|--------------|
-| **Visuelle Programmierung** | Drag-and-Drop-Programmierung mit Google Blockly 12.x |
-| **Event-Action-System** | GameMaker 7.0 kompatible ereignisgesteuerte Logik |
-| **Multi-Plattform-Export** | Windows EXE, HTML5, Linux, Kivy (Mobil/Desktop) |
+| **Visuelle Programmierung** | Drag-and-Drop-Codierung mit Google Blockly 12.x |
+| **Ereignis-Aktions-System** | GameMaker 7.0 kompatible ereignisgesteuerte Logik |
+| **Fähigkeitsbasierte Voreinstellungen** | Anfänger-, Fortgeschrittenen- und Experten-Funktionssets |
+| **Multi-Plattform-Export** | Windows EXE, HTML5, Linux, Kivy (mobil/Desktop) |
 | **Asset-Verwaltung** | Sprites, Sounds, Hintergründe, Schriften und Räume |
-| **Mehrsprachige Oberfläche** | Englisch, Französisch, Deutsch, Italienisch, Spanisch, Portugiesisch, Slowenisch, Ukrainisch, Russisch |
-| **Erweiterbar** | Plugin-System für benutzerdefinierte Events und Aktionen |
+| **Mehrsprachige UI** | Englisch, Französisch, Deutsch, Italienisch, Spanisch, Portugiesisch, Slowenisch, Ukrainisch, Russisch |
+| **Erweiterbar** | Plugin-System für benutzerdefinierte Ereignisse und Aktionen |
 
 ---
 
@@ -34,13 +51,13 @@ PyGameMaker ist eine Open-Source-IDE, die die Erstellung von 2D-Spielen durch vi
 
 ### Installation
 
-1. Repository klonen:
+1. Klonen Sie das Repository:
    ```bash
    git clone https://github.com/Gabe1290/pythongm.git
    cd pythongm
    ```
 
-2. Virtuelle Umgebung erstellen (empfohlen):
+2. Erstellen Sie eine virtuelle Umgebung (empfohlen):
    ```bash
    python -m venv venv
    source venv/bin/activate  # Linux/macOS
@@ -48,12 +65,12 @@ PyGameMaker ist eine Open-Source-IDE, die die Erstellung von 2D-Spielen durch vi
    venv\Scripts\activate     # Windows
    ```
 
-3. Abhängigkeiten installieren:
+3. Installieren Sie die Abhängigkeiten:
    ```bash
    pip install -r requirements.txt
    ```
 
-4. PyGameMaker starten:
+4. Starten Sie PyGameMaker:
    ```bash
    python main.py
    ```
@@ -63,29 +80,33 @@ PyGameMaker ist eine Open-Source-IDE, die die Erstellung von 2D-Spielen durch vi
 ## Grundkonzepte
 
 ### Objekte
-Spielentitäten mit Sprites, Eigenschaften und Verhaltensweisen. Jedes Objekt kann mehrere Events mit zugehörigen Aktionen haben.
+Spielentitäten mit Sprites, Eigenschaften und Verhaltensweisen. Jedes Objekt kann mehrere Ereignisse mit zugehörigen Aktionen haben.
 
-### Events (Ereignisse)
+### Ereignisse
 Auslöser, die Aktionen ausführen, wenn bestimmte Bedingungen eintreten:
-- **Create (Erstellen)** - Wenn eine Instanz erstellt wird
-- **Step (Schritt)** - Jeden Frame (typischerweise 60 FPS)
-- **Draw (Zeichnen)** - Benutzerdefinierte Renderphase
-- **Destroy (Zerstören)** - Wenn eine Instanz zerstört wird
-- **Keyboard (Tastatur)** - Taste gedrückt, losgelassen oder gehalten
-- **Mouse (Maus)** - Klicks, Bewegung, Betreten/Verlassen
-- **Collision (Kollision)** - Wenn Instanzen sich berühren
+- **Create** - Wenn eine Instanz erstellt wird
+- **Step** - Jeden Frame (typischerweise 60 FPS)
+- **Draw** - Benutzerdefinierte Renderphase
+- **Destroy** - Wenn eine Instanz zerstört wird
+- **Keyboard** - Taste gedrückt, losgelassen oder gehalten
+- **Mouse** - Klicks, Bewegung, Betreten/Verlassen
+- **Collision** - Wenn Instanzen sich berühren
 - **Alarm** - Countdown-Timer (12 verfügbar)
 
+Siehe die [Ereignis-Referenz](Event-Reference_de) für vollständige Dokumentation.
+
 ### Aktionen
-Operationen, die ausgeführt werden, wenn Events ausgelöst werden. Über 80 integrierte Aktionen für:
+Operationen, die ausgeführt werden, wenn Ereignisse ausgelöst werden. 40+ eingebaute Aktionen für:
 - Bewegung und Physik
 - Zeichnen und Sprites
-- Punktestand, Leben und Gesundheit
+- Punktzahl, Leben und Gesundheit
 - Sound und Musik
 - Instanz- und Raumverwaltung
 
-### Räume (Rooms)
-Spielebenen, in denen Sie Objektinstanzen platzieren, Hintergründe festlegen und den Spielbereich definieren.
+Siehe die [Vollständige Aktions-Referenz](Full-Action-Reference_de) für vollständige Dokumentation.
+
+### Räume
+Spiellevel, in denen Sie Objektinstanzen platzieren, Hintergründe festlegen und den Spielbereich definieren.
 
 ---
 
@@ -93,32 +114,32 @@ Spielebenen, in denen Sie Objektinstanzen platzieren, Hintergründe festlegen un
 
 PyGameMaker integriert Google Blockly für visuelle Programmierung. Blöcke sind in Kategorien organisiert:
 
-- **Events** - Create, Step, Draw, Keyboard, Mouse
-- **Bewegung** - Geschwindigkeit, Richtung, Position, Schwerkraft
+- **Ereignisse** - Create, Step, Draw, Keyboard, Mouse
+- **Bewegung** - Geschwindigkeit, Richtung, Position, Gravitation
 - **Timing** - Alarme und Verzögerungen
 - **Zeichnen** - Formen, Text, Sprites
-- **Punktestand/Leben/Gesundheit** - Spielzustandsverfolgung
+- **Punktzahl/Leben/Gesundheit** - Spielzustandsverfolgung
 - **Instanz** - Objekte erstellen und zerstören
 - **Raum** - Navigation und Verwaltung
 - **Werte** - Variablen und Ausdrücke
 - **Sound** - Audiowiedergabe
-- **Ausgabe** - Debugging und Anzeige
+- **Ausgabe** - Debug und Anzeige
 
 ---
 
-## Exportoptionen
+## Export-Optionen
 
 ### Windows EXE
-Eigenständige Windows-Ausführungsdateien mit PyInstaller. Kein Python auf dem Zielcomputer erforderlich.
+Eigenständige Windows-Executables mit PyInstaller. Kein Python auf dem Zielrechner erforderlich.
 
 ### HTML5
 Einzeldatei-Webspiele, die in jedem modernen Browser laufen. Mit gzip komprimiert für schnelles Laden.
 
 ### Linux
-Native Linux-Ausführungsdateien für Python 3.10+ Umgebungen.
+Native Linux-Executables für Python 3.10+ Umgebungen.
 
 ### Kivy
-Plattformübergreifende Apps für Mobilgeräte (iOS/Android) und Desktop über Buildozer.
+Plattformübergreifende Apps für Mobil (iOS/Android) und Desktop über Buildozer.
 
 ---
 
@@ -135,28 +156,35 @@ projektname/
 ├── scripts/          # Benutzerdefinierte Skripte
 ├── sounds/           # Audiodateien und Metadaten
 ├── sprites/          # Sprite-Bilder und Metadaten
-└── thumbnails/       # Generierte Miniaturansichten
+└── thumbnails/       # Generierte Asset-Miniaturansichten
 ```
 
 ---
 
 ## Wiki-Inhalt
 
-### Deutsche Dokumentation
+### Voreinstellungen & Referenz
+- [Voreinstellungs-Leitfaden](Preset-Guide_de) - Überblick über das Voreinstellungssystem
+- [Anfänger-Voreinstellung](Beginner-Preset_de) - Wesentliche Funktionen für neue Benutzer
+- [Fortgeschrittenen-Voreinstellung](Intermediate-Preset_de) - Zusätzliche Funktionen
+- [Ereignis-Referenz](Event-Reference_de) - Vollständige Ereignisdokumentation
+- [Vollständige Aktions-Referenz](Full-Action-Reference_de) - Vollständige Aktionsdokumentation
+
+### Tutorials & Anleitungen
 - [Erste Schritte](Erste_Schritte_de) - Erste Schritte mit PyGameMaker
-- [Ihr erstes Spiel erstellen](Erstes_Spiel_de) - Schritt-für-Schritt-Anleitung
-- [Objekt-Editor](Objekt_Editor_de) - Mit Spielobjekten arbeiten
+- [Ihr Erstes Spiel](Erstes_Spiel_de) - Tutorial-Durchgang
+- [Objekt-Editor](Objekt_Editor_de) - Arbeiten mit Spielobjekten
 - [Raum-Editor](Raum_Editor_de) - Level gestalten
-- [Events und Aktionen](Events_und_Aktionen_de) - Spiellogik-Referenz
+- [Ereignisse und Aktionen](Events_und_Aktionen_de) - Spiellogik-Referenz
 - [Visuelle Programmierung](Visuelle_Programmierung_de) - Blockly-Blöcke verwenden
-- [Spiele exportieren](Spiele_Exportieren_de) - Für verschiedene Plattformen bauen
+- [Spiele Exportieren](Spiele_Exportieren_de) - Für verschiedene Plattformen bauen
 - [FAQ](FAQ_de) - Häufig gestellte Fragen
 
 ---
 
-## Mitwirken
+## Beitragen
 
-Beiträge sind willkommen! Siehe unsere Richtlinien für:
+Beiträge sind willkommen! Siehe unsere Beitragsrichtlinien für:
 - Fehlerberichte und Funktionsanfragen
 - Code-Beiträge
 - Übersetzungen
@@ -175,5 +203,5 @@ Copyright (c) 2024-2025 Gabriel Thullen
 ## Links
 
 - [GitHub Repository](https://github.com/Gabe1290/pythongm)
-- [Issue Tracker](https://github.com/Gabe1290/pythongm/issues)
+- [Issue-Tracker](https://github.com/Gabe1290/pythongm/issues)
 - [Releases](https://github.com/Gabe1290/pythongm/releases)

@@ -12,12 +12,29 @@ PyGameMaker is an open-source IDE that makes 2D game creation accessible through
 
 ---
 
+## Choose Your Skill Level
+
+PyGameMaker uses **presets** to control which events and actions are available. This helps beginners focus on essential features while allowing experienced users to access the full toolset.
+
+| Preset | Best For | Features |
+|--------|----------|----------|
+| [**Beginner**](Beginner-Preset) | New to game development | 4 events, 17 actions - Movement, collisions, score, rooms |
+| [**Intermediate**](Intermediate-Preset) | Some experience | +4 events, +12 actions - Lives, health, sound, alarms, drawing |
+| **Advanced** | Experienced users | All 40+ events and actions available |
+
+**New users:** Start with the [Beginner Preset](Beginner-Preset) to learn the fundamentals without being overwhelmed.
+
+See the [Preset Guide](Preset-Guide) for a complete overview of the preset system.
+
+---
+
 ## Features at a Glance
 
 | Feature | Description |
 |---------|-------------|
 | **Visual Programming** | Drag-and-drop coding with Google Blockly 12.x |
 | **Event-Action System** | GameMaker 7.0 compatible event-driven logic |
+| **Skill-Based Presets** | Beginner, Intermediate, and Advanced feature sets |
 | **Multi-Platform Export** | Windows EXE, HTML5, Linux, Kivy (mobile/desktop) |
 | **Asset Management** | Sprites, sounds, backgrounds, fonts, and rooms |
 | **Multi-Language UI** | English, French, German, Italian, Spanish, Portuguese, Slovenian, Ukrainian, Russian |
@@ -76,13 +93,17 @@ Triggers that execute actions when specific conditions occur:
 - **Collision** - When instances touch
 - **Alarm** - Countdown timers (12 available)
 
+See the [Event Reference](Event-Reference) for complete documentation.
+
 ### Actions
-Operations performed when events trigger. 80+ built-in actions for:
+Operations performed when events trigger. 40+ built-in actions for:
 - Movement and physics
 - Drawing and sprites
 - Score, lives, and health
 - Sound and music
 - Instance and room management
+
+See the [Full Action Reference](Full-Action-Reference) for complete documentation.
 
 ### Rooms
 Game levels where you place object instances, set backgrounds, and define the play area.
@@ -142,15 +163,22 @@ project_name/
 
 ## Wiki Contents
 
-### English Documentation
-- [[Getting-Started]] - First steps with PyGameMaker
-- [[Creating-Your-First-Game]] - Tutorial walkthrough
-- [[Object-Editor]] - Working with game objects
-- [[Room-Editor]] - Designing levels
-- [[Events-and-Actions]] - Game logic reference
-- [[Visual-Programming]] - Using Blockly blocks
-- [[Exporting-Games]] - Build for different platforms
-- [[FAQ]] - Frequently asked questions
+### Presets & Reference
+- [Preset Guide](Preset-Guide) - Overview of the preset system
+- [Beginner Preset](Beginner-Preset) - Essential features for new users
+- [Intermediate Preset](Intermediate-Preset) - Additional features for growing skills
+- [Event Reference](Event-Reference) - Complete event documentation
+- [Full Action Reference](Full-Action-Reference) - Complete action documentation
+
+### Tutorials & Guides
+- [Getting-Started](Getting-Started) - First steps with PyGameMaker
+- [Creating-Your-First-Game](Creating-Your-First-Game) - Tutorial walkthrough
+- [Object-Editor](Object-Editor) - Working with game objects
+- [Room-Editor](Room-Editor) - Designing levels
+- [Events-and-Actions](Events-and-Actions) - Game logic reference
+- [Visual-Programming](Visual-Programming) - Using Blockly blocks
+- [Exporting-Games](Exporting-Games) - Build for different platforms
+- [FAQ](FAQ) - Frequently asked questions
 
 ---
 
