@@ -199,9 +199,9 @@ PyGameMaker інтегрує Google Blockly для візуального про
 
 ## Ліцензія
 
-PyGameMaker ліцензовано під **GNU General Public License v3 (GPLv3)**.
+Вихідний код PyGameMaker ліцензовано під **ліцензією MIT**.  Документація ліцензована під **CC BY 4.0**.
 
-Copyright (c) 2024-2025 Gabriel Thullen
+Gabriel Thullen, 2025-2026
 
 ---
 

@@ -199,9 +199,9 @@ Les contributions sont les bienvenues! Consultez nos directives de contribution 
 
 ## Licence
 
-PyGameMaker est sous licence **GNU General Public License v3 (GPLv3)**.
+Le code source de PyGameMaker est publié sous la **Licence MIT**.  Cette documentation est publiée sous **CC BY 4.0**.
 
-Copyright (c) 2024-2025 Gabriel Thullen
+Gabriel Thullen, 2025-2026
 
 ---
 

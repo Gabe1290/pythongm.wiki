@@ -16,7 +16,7 @@ PyGameMaker is an open-source game development IDE inspired by GameMaker 7.0. It
 
 ### Is PyGameMaker free?
 
-Yes! PyGameMaker is completely free and open-source under the GNU General Public License v3 (GPLv3).
+Yes! PyGameMaker is completely free and open-source — the source code is under the MIT License, and the documentation under CC BY 4.0.
 
 ### What platforms can I export to?
 
@@ -239,7 +239,7 @@ Game size includes Python and all libraries. To reduce size:
 
 ### Can I sell games made with PyGameMaker?
 
-Yes! Under the GPLv3 license, you can sell your games. However, if you modify PyGameMaker itself, those modifications must also be open-source.
+Yes! Games you create are entirely yours to sell. PyGameMaker's source code is under the permissive MIT License, so you can use it freely in commercial projects — and unlike copyleft licenses, you are not required to open-source your own modifications (though contributions back are always welcome).
 
 ---
 
