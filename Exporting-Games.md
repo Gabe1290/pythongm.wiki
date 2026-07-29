@@ -15,9 +15,17 @@ PyGameMaker can export your game to multiple platforms. This guide covers each e
 | Platform | Format | Requirements |
 |----------|--------|--------------|
 | **Windows** | .exe | PyInstaller |
+| **macOS** | .app | PyInstaller (on a Mac) |
 | **HTML5** | .html | Modern browser |
-| **Linux** | Binary | Python 3.10+ |
-| **Kivy** | .apk/.ipa | Buildozer |
+| **Linux** | Binary | PyInstaller, Python 3.10+ |
+| **Kivy / Android** | Source / .apk | Buildozer |
+| **Project (.zip)** | .zip | — (share the editable project) |
+
+> **Nothing is dropped silently.** If your game uses an action a target can't
+> reproduce (for example a few actions aren't supported by the Kivy/Android
+> export), the export still succeeds but tells you exactly which actions were
+> **skipped** so you can adjust. If your project uses a disabled
+> [extension](Extensions) (e.g. the 3D View), the IDE warns you on load.
 
 ---
 
@@ -27,7 +35,7 @@ Create a standalone Windows executable that runs without Python installed.
 
 ### How to Export
 
-1. Go to **File > Export > Windows EXE**
+1. Open **File → Export Project…** (Ctrl+E) and choose **Windows**
 2. Choose an output folder
 3. Wait for the build process to complete
 4. Find the .exe file in the output folder
@@ -63,13 +71,37 @@ To share your game:
 
 ---
 
+## macOS App Export
+
+Create a native macOS `.app` bundle with PyInstaller.
+
+### How to Export
+
+1. Open **File → Export Project…** (Ctrl+E) and choose **macOS**
+2. Choose an output folder
+3. Wait for the build to complete
+4. Find `MyGame.app` in the output folder
+
+### Requirements
+
+- A **Mac** to build on (cross-compilation from Windows/Linux is not supported)
+- PyInstaller and Kivy installed in the build Python
+
+### Distribution
+
+Zip the `.app` bundle to share it. Unsigned apps trigger Gatekeeper on other
+Macs — users right-click → **Open** the first time, or you sign/notarize the app
+with an Apple Developer account.
+
+---
+
 ## HTML5 Export
 
 Create a single HTML file that runs in web browsers.
 
 ### How to Export
 
-1. Go to **File > Export > HTML5**
+1. Go to **File → Export as HTML5…**
 2. Choose an output location
 3. Select options (compression, etc.)
 4. Click Export
@@ -121,7 +153,7 @@ Create a native Linux executable.
 
 ### How to Export
 
-1. Go to **File > Export > Linux**
+1. Open **File → Export Project…** (Ctrl+E) and choose **Linux**
 2. Choose an output folder
 3. Wait for the build process
 
@@ -154,7 +186,7 @@ Create mobile apps for iOS and Android using the Kivy framework.
 
 ### How to Export
 
-1. Go to **File > Export > Kivy**
+1. Go to **File → Export to Kivy…**
 2. Choose output folder
 3. Configure mobile settings
 4. Export the Kivy project
