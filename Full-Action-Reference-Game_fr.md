@@ -160,6 +160,7 @@ Dessiner une chaîne de texte à une position
 | `x` | Nombre | `0` | Position X |
 | `y` | Nombre | `0` | Position Y |
 | `relative` | Oui/Non | Non | Dessiner par rapport à la position de cette instance au lieu de coordonnées d'écran absolues; optionnel |
+| `color` | Couleur | — | Couleur du texte (par ex. #ffffff). Vide = la couleur de dessin active, sinon noir.; optionnel |
 
 ### Dessiner une variable
 
@@ -191,6 +192,20 @@ Remplir toute la zone d'affichage d'une couleur unie
 |-----------|------|---------|-------|
 | `color` | Couleur | `#000000` | Couleur hexadécimale RVB |
 
+### Charger la partie
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `load_game` |
+| **Icône** | 📂 |
+| **Catégorie** | Jeu |
+
+Restaure la salle, le score, les vies, la santé, les variables globales et l'état des instances depuis un fichier de sauvegarde
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `filename` | Texte | `savegame.sav` | Nom du fichier de sauvegarde à charger (dans le dossier saves/ du projet) |
+
 ### Ouvrir une page web
 
 | Propriété | Valeur |
@@ -216,6 +231,20 @@ Ouvrir une URL dans le navigateur par défaut
 Redémarrer le jeu depuis la salle de départ
 
 *Paramètres:* aucun
+
+### Sauvegarder la partie
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `save_game` |
+| **Icône** | 💾 |
+| **Catégorie** | Jeu |
+
+Enregistre dans un fichier la salle courante, le score, les vies, la santé, les variables globales et l'état des instances
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `filename` | Texte | `savegame.sav` | Nom du fichier de sauvegarde (écrit dans le dossier saves/ du projet) |
 
 ### Définir l'alpha
 
@@ -319,6 +348,49 @@ Afficher un message
 |-----------|------|---------|-------|
 | `message` | Texte | `Hello!` | Texte du message |
 
+### Afficher une vidéo
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `show_video` |
+| **Icône** | 🎬 |
+| **Catégorie** | Jeu |
+
+Lit un fichier vidéo dans le lecteur vidéo par défaut du système : il s'ouvre dans une fenêtre séparée, il n'est pas dessiné dans le jeu lui-même
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `filename` | Texte | — | Chemin vers le fichier vidéo |
+| `fullscreen` | Oui/Non | Non | Demander une lecture en plein écran (selon ce que permet le lecteur de votre système); optionnel |
+
+### Écran d'accueil : afficher une image
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `splash_show_image` |
+| **Icône** | 🖼️ |
+| **Catégorie** | Jeu |
+
+Affiche un sprite en plein écran et met le jeu en pause jusqu'à ce que le joueur le referme
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `image` | Sprite | — | Sprite à afficher en plein écran |
+
+### Écran d'accueil : afficher un texte
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `splash_show_text` |
+| **Icône** | 💬 |
+| **Catégorie** | Jeu |
+
+Affiche un message et met le jeu en pause jusqu'à ce que le joueur le referme
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `text` | Texte | — | Message à afficher |
+
 ---
 
 ## Autres Catégories
@@ -327,11 +399,13 @@ Afficher un message
 - [Instance](Full-Action-Reference-Instance_fr) (12)
 - [Score](Full-Action-Reference-Score_fr) (11)
 - [Salle](Full-Action-Reference-Room_fr) (13)
-- [Minuterie](Full-Action-Reference-Timing_fr) (2)
+- [Minuterie](Full-Action-Reference-Timing_fr) (8)
 - [Audio](Full-Action-Reference-Audio_fr) (6)
 - [Contrôle](Full-Action-Reference-Control_fr) (19)
 - [Grille](Full-Action-Reference-Grid_fr) (4)
 - [Vues](Full-Action-Reference-Views_fr) (2)
-- [Vue 3D](Full-Action-Reference-3D-View-Actions_fr) (4)
+- [Vue 3D](Full-Action-Reference-3D-View-Actions_fr) (16)
+- [Réseau](Full-Action-Reference-Network-Actions_fr) (15)
+- [Particules](Full-Action-Reference-Particles_fr) (8)
 
 [← Retour à la Référence Complète des Actions](Full-Action-Reference_fr)

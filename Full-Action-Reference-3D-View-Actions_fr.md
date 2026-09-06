@@ -4,6 +4,54 @@
 
 > **Généré automatiquement** à partir du registre d'actions de l'IDE par `tools/gen_action_reference.py` — ne pas modifier à la main ; relancez le générateur après avoir changé les actions. Les traductions proviennent de `tools/action_ref_i18n.py`.
 
+### Appliquer la gravité
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `apply_gravity` |
+| **Icône** | ⬇️ |
+| **Catégorie** | Vue 3D |
+
+Physique de chute et d'atterrissage continue pour la caméra Block World : à placer dans l'événement Pas (et non dans un événement de touche maintenue), pour qu'elle s'exécute à chaque image, qu'il y ait une saisie de déplacement ou non. Sans effet tant que le paramètre Gravité de « Activer la vue Block World » ne dépasse pas 0
+
+*Paramètres:* aucun
+
+### Casser un bloc
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `break_block` |
+| **Icône** | ⛏️ |
+| **Catégorie** | Vue 3D |
+
+Retire le bloc visé par la caméra ; le ramasse aussi dans l'inventaire de l'instance qui appelle l'action si l'inventaire de « Activer la vue Block World » est actif, et refuse de le retirer si le bloc est protégé (« Définir la protection des blocs ») et que la clé requise n'est pas dans l'inventaire
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `reach` | Nombre | `5` | Portée devant vous, en cases de la grille; optionnel |
+
+### Dessiner l'ATH Block World
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `draw_block_world_hud` |
+| **Icône** | 🧰 |
+| **Catégorie** | Vue 3D |
+
+Dessine un réticule et une barre d'accès rapide (la case sélectionnée est mise en évidence, avec un compteur sur chaque case dès que l'inventaire est actif) : à appeler depuis l'événement Dessiner de l'objet joueur ou caméra lui-même
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `slot_size` | Nombre | `40` | Largeur et hauteur de chaque case de la barre, en pixels; optionnel |
+| `gap` | Nombre | `6` | Espace entre les cases de la barre, en pixels; optionnel |
+| `margin_bottom` | Nombre | `16` | Espace entre la barre et le bas de l'écran; optionnel |
+| `back_color` | Couleur | `#202020` | Couleur de remplissage d'une case non sélectionnée; optionnel |
+| `selected_color` | Couleur | `#ffd040` | Couleur de remplissage de la case sélectionnée; optionnel |
+| `border_color` | Couleur | `#ffffff` | Couleur du contour de toutes les cases; optionnel |
+| `text_color` | Couleur | `#ffffff` | Couleur de l'étiquette de type de bloc sur chaque case; optionnel |
+| `crosshair_size` | Nombre | `12` | Largeur et hauteur du réticule central, en pixels; optionnel |
+| `crosshair_color` | Couleur | `#ffffff` | Couleur du réticule central; optionnel |
+
 ### Dessiner l'ATH DOOM
 
 | Propriété | Valeur |
@@ -53,6 +101,41 @@ Dessiner une mini-carte orientée nord des murs de la salle en lancer de rayons,
 | `back_color` | Couleur | `#101018` | Couleur du panneau derrière la carte; optionnel |
 | `wall_color` | Couleur | `#8080a0` | Couleur des lignes des murs; optionnel |
 | `player_color` | Couleur | `#ffd040` | Couleur du repère de caméra et de sa ligne de cap; optionnel |
+| `mark_object` | Objet | — | Marquer en plus d'un point sur la carte chaque instance de cet objet (vide = n'afficher que les murs et le joueur); optionnel |
+| `mark_color` | Couleur | `#40e0ff` | Couleur des points de « Marquer l'objet »; optionnel |
+| `mark_object_2` | Objet | — | Un deuxième objet à marquer, avec sa propre couleur; optionnel |
+| `mark_color_2` | Couleur | `#ff5050` | Couleur des points de « Marquer l'objet 2 »; optionnel |
+
+### Activer la vue Block World
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `enable_block_world_view` |
+| **Icône** | 🧱 |
+| **Catégorie** | Vue 3D |
+
+Affiche la salle en vue voxel à la première personne (une seule couche) au lieu de la vue de dessus
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `enable` | Oui/Non | Oui | Activé = vue des blocs à la première personne ; désactivé = vue de dessus normale |
+| `camera_object` | Objet | — | Objet dont la position + l'angle de vue est la caméra (vide = l'objet qui exécute cette action); optionnel |
+| `z_layer` | Nombre | `0` | Quelle couche du monde est dessinée (la phase 2a en dessine exactement une — pas encore de regard vers le haut ou le bas); optionnel |
+| `fov` | Nombre | `66` | Champ de vision horizontal en degrés; optionnel |
+| `render_distance` | Nombre | `20` | Longueur maximale des rayons en cases de grille; optionnel |
+| `cell_size` | Nombre | `32` | Taille de la case de la grille, en pixels (à faire correspondre à la grille de pose des blocs); optionnel |
+| `columns` | Nombre | `320` | Colonnes d'écran à traiter en lancer de rayons (moins = plus rapide/plus grossier); optionnel |
+| `wall_color` | Couleur | `#8a8a8a` | Couleur unie, utilisée seulement si les blocs texturés sont désactivés; optionnel |
+| `floor_color` | Couleur | `#3a2f1c` | Couleur unie du sol (la phase 2a ne texture pas encore le sol); optionnel |
+| `ceiling_color` | Couleur | `#87CEEB` | Couleur unie du plafond ou du ciel (la phase 2a n'a pas encore de ciel); optionnel |
+| `pitch` | Nombre | `0` | Degrés pour regarder vers le haut (+) ou vers le bas (−) ; 0 est l'horizontale; optionnel |
+| `wall_textured` | Oui/Non | Oui | Désactivé impose des couleurs de bloc unies, même si de vraies textures sont disponibles; optionnel |
+| `top_cast_res` | Nombre | `4` | Détail de texture des faces du dessus et du dessous : lignes échantillonnées toutes les N lignes d'écran (plus élevé = plus rapide et plus grossier, 0 = couleur moyenne unie au lieu d'une texture); optionnel |
+| `eye_height` | Nombre | `1.5` | Hauteur de la caméra au-dessus de la couche sur laquelle elle repose, en cases (1,5 = un corps de deux blocs de haut, nécessaire pour voir le dessus d'un bloc de sa propre couche et monter dessus); optionnel |
+| `gravity` | Nombre | `0` | Accélération vers le bas, en cases/pas², pour l'action « Sauter » et pour la gravité et les chutes (palier 7a). 0 (par défaut) conserve l'appui instantané d'origine de « Déplacer avec collision », sans saut ; une valeur typique tourne autour de 0,04; optionnel |
+| `inventory` | Oui/Non | Non | Activé = « Casser un bloc » ramasse ce qu'il casse et « Poser un bloc » puise dans cet inventaire (palier 7c) ; désactivé (par défaut) = pose illimitée façon mode créatif, comme avant le palier 7c; optionnel |
+| `generate` | Oui/Non | Non | Activé = génère par procédure un terrain vallonné autour de la caméra au fil de l'exploration (palier 7e), à partir de la graine ci-dessous ; désactivé (par défaut) = seuls existent les blocs posés à la main ou chargés, comme avant le palier 7e; optionnel |
+| `seed` | Nombre | `0` | Graine du monde pour « Générer le terrain » : la même graine produit toujours le même terrain sur cette plateforme. Ignorée si « Générer le terrain » est désactivé; optionnel |
 
 ### Activer la vue Raycast
 
@@ -83,6 +166,125 @@ Afficher la salle en vue 3D à la première personne façon Doom/Wolfenstein (mu
 | `floor_cast_res` | Nombre | `4` | Sous-échantillonnage du sol projeté (plus élevé = plus rapide + plus grossier); optionnel |
 | `viewport_height` | Nombre | `0` | Réduire la vue 3D à cette hauteur en pixels (format boîte aux lettres), en réservant la bande inférieure pour une barre d'état façon DOOM (0 = pleine hauteur de la fenêtre, inchangé); optionnel |
 
+### Sauter
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `jump` |
+| **Icône** | ⬆️ |
+| **Catégorie** | Vue 3D |
+
+Donne à la caméra Block World une vitesse vers le haut, uniquement lorsqu'elle repose sur un sol solide (ni double saut, ni saut en l'air). Nécessite une Gravité configurée (« Activer la vue Block World ») et « Appliquer la gravité » dans l'événement Pas, sans quoi rien ne la fait redescendre
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `speed` | Nombre | `0.35` | Vitesse initiale vers le haut, en cases par pas; optionnel |
+
+### Charger un monde Block World
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `load_block_world` |
+| **Icône** | 📂 |
+| **Catégorie** | Vue 3D |
+
+Charge un monde préparé à l'avance (blocs posés par un générateur ou écrits à la main) dans la salle courante, en remplaçant les blocs qui s'y trouvent
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `data_file` | Texte | — | Chemin vers un fichier JSON de monde de blocs, relatif au dossier du projet (par ex. blocks/room1.json) |
+
+### Regarder en haut / en bas
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `set_look_pitch` |
+| **Icône** | 🔭 |
+| **Catégorie** | Vue 3D |
+
+Incline la vue Block World vers le haut ou vers le bas
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `pitch` | Nombre | `0` | Degrés pour regarder vers le haut (+) ou vers le bas (−) ; 0 est l'horizontale |
+| `relative` | Oui/Non | Non | Activé = ajouter à l'angle actuel, pour une commande de visée que l'on maintient ; désactivé = fixer l'angle directement; optionnel |
+
+### Déplacer avec collision
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `move_and_collide` |
+| **Icône** | 🚶 |
+| **Catégorie** | Vue 3D |
+
+Déplace d'un pas, en vérifiant la grille de blocs, avec appui automatique (monter d'un bloc, redescendre de n'importe quelle hauteur) : le z_layer de la caméra suit s'il s'agit de la caméra Block World
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `dx` | Nombre | `0` | Distance à parcourir sur x pendant ce pas, en pixels |
+| `dy` | Nombre | `0` | Distance à parcourir sur y pendant ce pas, en pixels |
+| `collide` | Oui/Non | Oui | Désactivé ignore entièrement la grille de blocs (vol libre / débogage); optionnel |
+
+### Poser un bloc
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `place_block` |
+| **Icône** | 🧱 |
+| **Catégorie** | Vue 3D |
+
+Pose un bloc dans la case vide visée par la caméra : sans limite, sauf si l'inventaire de « Activer la vue Block World » est actif, auquel cas il puise dans ce que « Casser un bloc » a ramassé
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `block` | Choix | `stone` | Quel type de bloc poser; Choix: `brick`, `clay`, `coal_block`, `cobble`, `desert_sand`, `diamond_block`, `dirt`, `glass`, `gold_block`, `grass`, `gravel`, `ice`, `jungle_plank`, `leaves`, `mese_block`, `obsidian`, `pine_plank`, `sand`, `sandstone`, `snow`, `stone`, `water`, `wood_log`, `wood_plank`, `wool_black`, `wool_blue`, `wool_green`, `wool_red`, `wool_white`, `wool_yellow` |
+| `reach` | Nombre | `5` | Portée de construction devant vous, en cases de la grille; optionnel |
+
+### Choisir une case de la barre
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `select_hotbar_slot` |
+| **Icône** | 🔢 |
+| **Catégorie** | Vue 3D |
+
+Choisit le bloc sélectionné dans la barre d'accès rapide, avec lequel « Poser un bloc » construira : donnez l'expression « hotbar_block » au paramètre Bloc de « Poser un bloc » pour l'utiliser
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `index` | Nombre | `0` | Numéro de case dans la barre d'accès rapide, qui reboucle aux deux extrémités |
+| `relative` | Oui/Non | Non | Activé = ajouter à la case actuelle, pour faire défiler avec [ ] ou la molette ; désactivé = y aller directement; optionnel |
+
+### Définir la protection des blocs
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `set_block_protection` |
+| **Icône** | 🔒 |
+| **Catégorie** | Vue 3D |
+
+Exige un type de bloc précis dans l'inventaire avant que « Casser un bloc » puisse retirer un type de bloc donné : à appeler une fois par type protégé ; nécessite l'inventaire de « Activer la vue Block World », sans quoi la condition ne pourra jamais être satisfaite
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `block_type` | Choix | `diamond_block` | Quel type de bloc devient protégé; Choix: `brick`, `clay`, `coal_block`, `cobble`, `desert_sand`, `diamond_block`, `dirt`, `glass`, `gold_block`, `grass`, `gravel`, `ice`, `jungle_plank`, `leaves`, `mese_block`, `obsidian`, `pine_plank`, `sand`, `sandstone`, `snow`, `stone`, `water`, `wood_log`, `wood_plank`, `wool_black`, `wool_blue`, `wool_green`, `wool_red`, `wool_white`, `wool_yellow` |
+| `required_key` | Choix | `gold_block` | Quel type de bloc doit être dans l'inventaire pour pouvoir le casser; Choix: `brick`, `clay`, `coal_block`, `cobble`, `desert_sand`, `diamond_block`, `dirt`, `glass`, `gold_block`, `grass`, `gravel`, `ice`, `jungle_plank`, `leaves`, `mese_block`, `obsidian`, `pine_plank`, `sand`, `sandstone`, `snow`, `stone`, `water`, `wood_log`, `wood_plank`, `wool_black`, `wool_blue`, `wool_green`, `wool_red`, `wool_white`, `wool_yellow` |
+
+### Définir la récompense d'un bloc
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `set_block_reward` |
+| **Icône** | 💎 |
+| **Catégorie** | Vue 3D |
+
+Accorde des points quand « Casser un bloc » retire avec succès un type de bloc donné : à appeler une fois par type récompensé (par ex. dans l'événement Création de la salle, juste après « Activer la vue Block World »). Un bloc de minerai ou de gemme à extraire : placez-le dans le terrain, enregistrez sa récompense, et le casser accorde les points automatiquement
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `block_type` | Choix | `diamond_block` | Quel type de bloc rapporte des points quand on le casse; Choix: `brick`, `clay`, `coal_block`, `cobble`, `desert_sand`, `diamond_block`, `dirt`, `glass`, `gold_block`, `grass`, `gravel`, `ice`, `jungle_plank`, `leaves`, `mese_block`, `obsidian`, `pine_plank`, `sand`, `sandstone`, `snow`, `stone`, `water`, `wood_log`, `wood_plank`, `wool_black`, `wool_blue`, `wool_green`, `wool_red`, `wool_white`, `wool_yellow` |
+| `points` | Nombre | `10` | Points accordés par bloc cassé de ce type |
+
 ### Définir l'angle de vue
 
 | Propriété | Valeur |
@@ -106,11 +308,13 @@ Définir la direction du regard de l'instance pour une caméra à lancer de rayo
 - [Instance](Full-Action-Reference-Instance_fr) (12)
 - [Score](Full-Action-Reference-Score_fr) (11)
 - [Salle](Full-Action-Reference-Room_fr) (13)
-- [Minuterie](Full-Action-Reference-Timing_fr) (2)
+- [Minuterie](Full-Action-Reference-Timing_fr) (8)
 - [Audio](Full-Action-Reference-Audio_fr) (6)
-- [Jeu](Full-Action-Reference-Game_fr) (20)
+- [Jeu](Full-Action-Reference-Game_fr) (25)
 - [Contrôle](Full-Action-Reference-Control_fr) (19)
 - [Grille](Full-Action-Reference-Grid_fr) (4)
 - [Vues](Full-Action-Reference-Views_fr) (2)
+- [Réseau](Full-Action-Reference-Network-Actions_fr) (15)
+- [Particules](Full-Action-Reference-Particles_fr) (8)
 
 [← Retour à la Référence Complète des Actions](Full-Action-Reference_fr)

@@ -160,6 +160,7 @@ Eine Textzeichenkette an einer Position zeichnen
 | `x` | Zahl | `0` | X-Position |
 | `y` | Zahl | `0` | Y-Position |
 | `relative` | Ja/Nein | Nein | Relativ zur Position dieser Instanz statt zu absoluten Bildschirmkoordinaten zeichnen; optional |
+| `color` | Farbe | — | Textfarbe (z. B. #ffffff). Leer = die aktive Zeichenfarbe, sonst Schwarz.; optional |
 
 ### Variable zeichnen
 
@@ -191,6 +192,20 @@ Den gesamten Anzeigebereich mit einer einfarbigen Farbe füllen
 |-----------|------|---------|-------|
 | `color` | Farbe | `#000000` | RGB-Hexfarbe |
 
+### Spiel laden
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `load_game` |
+| **Symbol** | 📂 |
+| **Kategorie** | Spiel |
+
+Stellt Raum, Punkte/Leben/Gesundheit, globale Variablen und Instanzzustände aus einer Speicherdatei wieder her
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `filename` | Text | `savegame.sav` | Name der zu ladenden Speicherdatei (aus dem Ordner saves/ des Projekts) |
+
 ### Webseite öffnen
 
 | Eigenschaft | Wert |
@@ -216,6 +231,20 @@ Eine URL im Standardbrowser öffnen
 Das Spiel vom Startraum aus neu starten
 
 *Parameter:* keine
+
+### Spiel speichern
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `save_game` |
+| **Symbol** | 💾 |
+| **Kategorie** | Spiel |
+
+Speichert den aktuellen Raum, Punkte/Leben/Gesundheit, globale Variablen und Instanzzustände in einer Datei
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `filename` | Text | `savegame.sav` | Name der Speicherdatei (wird in den Ordner saves/ des Projekts geschrieben) |
 
 ### Alpha setzen
 
@@ -319,6 +348,49 @@ Eine Nachricht anzeigen
 |-----------|------|---------|-------|
 | `message` | Text | `Hello!` | Nachrichtentext |
 
+### Video abspielen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `show_video` |
+| **Symbol** | 🎬 |
+| **Kategorie** | Spiel |
+
+Spielt eine Videodatei im Standard-Videoplayer des Systems ab – sie öffnet sich in einem eigenen Fenster und wird nicht im Spiel selbst dargestellt
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `filename` | Text | — | Pfad zur Videodatei |
+| `fullscreen` | Ja/Nein | Nein | Vollbildwiedergabe anfordern (ob das geht, hängt vom Player Ihres Systems ab); optional |
+
+### Startbild: Bild zeigen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `splash_show_image` |
+| **Symbol** | 🖼️ |
+| **Kategorie** | Spiel |
+
+Zeigt ein Sprite bildschirmfüllend und hält das Spiel an, bis der Spieler es wegklickt
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `image` | Sprite | — | Sprite, das bildschirmfüllend angezeigt wird |
+
+### Startbild: Text zeigen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `splash_show_text` |
+| **Symbol** | 💬 |
+| **Kategorie** | Spiel |
+
+Zeigt eine Nachricht und hält das Spiel an, bis der Spieler sie wegklickt
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `text` | Text | — | Anzuzeigende Nachricht |
+
 ---
 
 ## Weitere Kategorien
@@ -327,11 +399,13 @@ Eine Nachricht anzeigen
 - [Instanz](Full-Action-Reference-Instance_de) (12)
 - [Punkte](Full-Action-Reference-Score_de) (11)
 - [Raum](Full-Action-Reference-Room_de) (13)
-- [Zeitsteuerung](Full-Action-Reference-Timing_de) (2)
+- [Zeitsteuerung](Full-Action-Reference-Timing_de) (8)
 - [Audio](Full-Action-Reference-Audio_de) (6)
 - [Steuerung](Full-Action-Reference-Control_de) (19)
 - [Gitter](Full-Action-Reference-Grid_de) (4)
 - [Ansichten](Full-Action-Reference-Views_de) (2)
-- [3D-Ansicht](Full-Action-Reference-3D-View-Actions_de) (4)
+- [3D-Ansicht](Full-Action-Reference-3D-View-Actions_de) (16)
+- [Netzwerk](Full-Action-Reference-Network-Actions_de) (15)
+- [Partikel](Full-Action-Reference-Particles_de) (8)
 
 [← Zurück zur Vollständigen Aktionsreferenz](Full-Action-Reference_de)

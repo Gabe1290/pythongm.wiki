@@ -160,6 +160,7 @@ Nariši besedilni niz na položaju
 | `x` | Število | `0` | Položaj X |
 | `y` | Število | `0` | Položaj Y |
 | `relative` | Da/Ne | Ne | Nariši glede na položaj te instance namesto absolutnih zaslonskih koordinat; neobvezno |
+| `color` | Barva | — | Barva besedila (npr. #ffffff). Prazno = trenutna barva risanja, sicer črna.; neobvezno |
 
 ### Nariši spremenljivko
 
@@ -191,6 +192,20 @@ Zapolni celotno območje prikaza z enotno barvo
 |-----------|------|---------|-------|
 | `color` | Barva | `#000000` | Šestnajstiška barva RGB |
 
+### Naloži igro
+
+| Lastnost | Vrednost |
+|----------|-------|
+| **Ime** | `load_game` |
+| **Ikona** | 📂 |
+| **Kategorija** | Igra |
+
+Iz shranjene datoteke obnovi sobo, točke, življenja, zdravje, globalne spremenljivke in stanje primerkov
+
+| Parameter | Vrsta | Privzeto | Opombe |
+|-----------|------|---------|-------|
+| `filename` | Besedilo | `savegame.sav` | Ime shranjene datoteke za nalaganje (iz mape saves/ v projektu) |
+
 ### Odpri spletno stran
 
 | Lastnost | Vrednost |
@@ -216,6 +231,20 @@ Odpri URL v privzetem brskalniku
 Znova zaženi igro iz začetne sobe
 
 *Parametri:* brez
+
+### Shrani igro
+
+| Lastnost | Vrednost |
+|----------|-------|
+| **Ime** | `save_game` |
+| **Ikona** | 💾 |
+| **Kategorija** | Igra |
+
+V datoteko shrani trenutno sobo, točke, življenja, zdravje, globalne spremenljivke in stanje primerkov
+
+| Parameter | Vrsta | Privzeto | Opombe |
+|-----------|------|---------|-------|
+| `filename` | Besedilo | `savegame.sav` | Ime shranjene datoteke (zapiše se v mapo saves/ v projektu) |
 
 ### Nastavi prosojnost
 
@@ -319,6 +348,49 @@ Prikaži sporočilo
 |-----------|------|---------|-------|
 | `message` | Besedilo | `Hello!` | Besedilo sporočila |
 
+### Predvajaj video
+
+| Lastnost | Vrednost |
+|----------|-------|
+| **Ime** | `show_video` |
+| **Ikona** | 🎬 |
+| **Kategorija** | Igra |
+
+Predvaja video datoteko v privzetem predvajalniku sistema: odpre se v svojem oknu in se ne riše znotraj same igre
+
+| Parameter | Vrsta | Privzeto | Opombe |
+|-----------|------|---------|-------|
+| `filename` | Besedilo | — | Pot do video datoteke |
+| `fullscreen` | Da/Ne | Ne | Zahtevaj predvajanje čez cel zaslon (odvisno od predvajalnika v tvojem sistemu); neobvezno |
+
+### Uvodni zaslon: pokaži sliko
+
+| Lastnost | Vrednost |
+|----------|-------|
+| **Ime** | `splash_show_image` |
+| **Ikona** | 🖼️ |
+| **Kategorija** | Igra |
+
+Pokaže sličico čez ves zaslon in zaustavi igro, dokler je igralec ne zapre
+
+| Parameter | Vrsta | Privzeto | Opombe |
+|-----------|------|---------|-------|
+| `image` | Sprite | — | Sličica, ki naj se pokaže čez cel zaslon |
+
+### Uvodni zaslon: pokaži besedilo
+
+| Lastnost | Vrednost |
+|----------|-------|
+| **Ime** | `splash_show_text` |
+| **Ikona** | 💬 |
+| **Kategorija** | Igra |
+
+Pokaže sporočilo in zaustavi igro, dokler ga igralec ne zapre
+
+| Parameter | Vrsta | Privzeto | Opombe |
+|-----------|------|---------|-------|
+| `text` | Besedilo | — | Sporočilo, ki naj se pokaže |
+
 ---
 
 ## Druge Kategorije
@@ -327,11 +399,13 @@ Prikaži sporočilo
 - [Instanca](Full-Action-Reference-Instance_sl) (12)
 - [Rezultat](Full-Action-Reference-Score_sl) (11)
 - [Soba](Full-Action-Reference-Room_sl) (13)
-- [Čas](Full-Action-Reference-Timing_sl) (2)
+- [Čas](Full-Action-Reference-Timing_sl) (8)
 - [Zvok](Full-Action-Reference-Audio_sl) (6)
 - [Nadzor](Full-Action-Reference-Control_sl) (19)
 - [Mreža](Full-Action-Reference-Grid_sl) (4)
 - [Pogledi](Full-Action-Reference-Views_sl) (2)
-- [Pogled 3D](Full-Action-Reference-3D-View-Actions_sl) (4)
+- [Pogled 3D](Full-Action-Reference-3D-View-Actions_sl) (16)
+- [Omrežje](Full-Action-Reference-Network-Actions_sl) (15)
+- [Delci](Full-Action-Reference-Particles_sl) (8)
 
 [← Nazaj na Popolno Referenco Dejanj](Full-Action-Reference_sl)

@@ -4,6 +4,18 @@
 
 > **Généré automatiquement** à partir du registre d'actions de l'IDE par `tools/gen_action_reference.py` — ne pas modifier à la main ; relancez le générateur après avoir changé les actions. Les traductions proviennent de `tools/action_ref_i18n.py`.
 
+### Mettre la frise en pause
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `pause_timeline` |
+| **Icône** | ⏸️ |
+| **Catégorie** | Minuterie |
+
+Met la lecture de la frise chronologique en pause à la position courante
+
+*Paramètres:* aucun
+
 ### Régler une alarme
 
 | Propriété | Valeur |
@@ -19,6 +31,49 @@ Régler une alarme
 | `alarm_number` | Nombre | `0` | Quelle alarme (0-11) |
 | `steps` | Nombre | `30` | Nombre d'étapes avant le déclenchement de l'alarme (30 = 0,5 s à 60 IPS) |
 
+### Définir la frise chronologique
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `set_timeline` |
+| **Icône** | ⏱️ |
+| **Catégorie** | Minuterie |
+
+Définit l'étiquette de frise de cette instance et remet sa position à 0 (simple enregistrement — voir la note de la catégorie)
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `timeline` | Texte | — | Une étiquette pour votre propre usage ; ce n'est pas la recherche d'une ressource |
+
+### Définir la position dans la frise
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `set_timeline_position` |
+| **Icône** | ⏱️ |
+| **Catégorie** | Minuterie |
+
+Définit (ou décale) la position de cette instance sur la frise
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `position` | Nombre | `0` | Position, en pas |
+| `relative` | Oui/Non | Non | Ajouter à la position actuelle au lieu de la fixer de façon absolue |
+
+### Définir la vitesse de la frise
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `set_timeline_speed` |
+| **Icône** | ⏱️ |
+| **Catégorie** | Minuterie |
+
+Définit le multiplicateur de vitesse de lecture de la frise
+
+| Paramètre | Type | Défaut | Remarques |
+|-----------|------|---------|-------|
+| `speed` | Nombre | `1.0` | 1.0 = normal, 0.5 = moitié moins vite, 2.0 = deux fois plus vite |
+
 ### Attendre
 
 | Propriété | Valeur |
@@ -33,6 +88,30 @@ Mettre le jeu en pause pendant un certain nombre de millisecondes, puis continue
 |-----------|------|---------|-------|
 | `milliseconds` | Nombre | `1000` | Durée de la pause, en millisecondes (1000 = 1 seconde) |
 
+### Démarrer la frise
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `start_timeline` |
+| **Icône** | ▶️ |
+| **Catégorie** | Minuterie |
+
+Démarre ou reprend la lecture de la frise à partir de la position courante
+
+*Paramètres:* aucun
+
+### Arrêter la frise
+
+| Propriété | Valeur |
+|----------|-------|
+| **Nom** | `stop_timeline` |
+| **Icône** | ⏹️ |
+| **Catégorie** | Minuterie |
+
+Arrête la lecture de la frise et remet la position à 0
+
+*Paramètres:* aucun
+
 ---
 
 ## Autres Catégories
@@ -42,10 +121,12 @@ Mettre le jeu en pause pendant un certain nombre de millisecondes, puis continue
 - [Score](Full-Action-Reference-Score_fr) (11)
 - [Salle](Full-Action-Reference-Room_fr) (13)
 - [Audio](Full-Action-Reference-Audio_fr) (6)
-- [Jeu](Full-Action-Reference-Game_fr) (20)
+- [Jeu](Full-Action-Reference-Game_fr) (25)
 - [Contrôle](Full-Action-Reference-Control_fr) (19)
 - [Grille](Full-Action-Reference-Grid_fr) (4)
 - [Vues](Full-Action-Reference-Views_fr) (2)
-- [Vue 3D](Full-Action-Reference-3D-View-Actions_fr) (4)
+- [Vue 3D](Full-Action-Reference-3D-View-Actions_fr) (16)
+- [Réseau](Full-Action-Reference-Network-Actions_fr) (15)
+- [Particules](Full-Action-Reference-Particles_fr) (8)
 
 [← Retour à la Référence Complète des Actions](Full-Action-Reference_fr)

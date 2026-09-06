@@ -160,6 +160,7 @@ Desenhar uma cadeia de texto em uma posição
 | `x` | Número | `0` | Posição X |
 | `y` | Número | `0` | Posição Y |
 | `relative` | Sim/Não | Não | Desenhar em relação à posição desta instância em vez de coordenadas de tela absolutas; opcional |
+| `color` | Cor | — | Cor do texto (por ex. #ffffff). Vazio = a cor de desenho ativa, ou preto.; opcional |
 
 ### Desenhar variável
 
@@ -191,6 +192,20 @@ Preencher toda a área de visualização com uma cor uniforme
 |-----------|------|---------|-------|
 | `color` | Cor | `#000000` | Cor RGB hexadecimal |
 
+### Carregar o jogo
+
+| Propriedade | Valor |
+|----------|-------|
+| **Nome** | `load_game` |
+| **Ícone** | 📂 |
+| **Categoria** | Jogo |
+
+Repõe a sala, a pontuação, as vidas, a saúde, as variáveis globais e o estado das instâncias a partir de um ficheiro guardado
+
+| Parâmetro | Tipo | Padrão | Notas |
+|-----------|------|---------|-------|
+| `filename` | Texto | `savegame.sav` | Nome do ficheiro guardado a carregar (da pasta saves/ do projeto) |
+
 ### Abrir página web
 
 | Propriedade | Valor |
@@ -216,6 +231,20 @@ Abrir uma URL no navegador padrão
 Reiniciar o jogo a partir da sala inicial
 
 *Parâmetros:* nenhum
+
+### Guardar o jogo
+
+| Propriedade | Valor |
+|----------|-------|
+| **Nome** | `save_game` |
+| **Ícone** | 💾 |
+| **Categoria** | Jogo |
+
+Guarda num ficheiro a sala atual, a pontuação, as vidas, a saúde, as variáveis globais e o estado das instâncias
+
+| Parâmetro | Tipo | Padrão | Notas |
+|-----------|------|---------|-------|
+| `filename` | Texto | `savegame.sav` | Nome do ficheiro de gravação (escrito na pasta saves/ do projeto) |
 
 ### Definir transparência
 
@@ -319,6 +348,49 @@ Mostrar uma mensagem
 |-----------|------|---------|-------|
 | `message` | Texto | `Hello!` | Texto da mensagem |
 
+### Mostrar um vídeo
+
+| Propriedade | Valor |
+|----------|-------|
+| **Nome** | `show_video` |
+| **Ícone** | 🎬 |
+| **Categoria** | Jogo |
+
+Reproduz um ficheiro de vídeo no leitor de vídeo predefinido do sistema: abre numa janela separada, não é desenhado dentro do próprio jogo
+
+| Parâmetro | Tipo | Padrão | Notas |
+|-----------|------|---------|-------|
+| `filename` | Texto | — | Caminho para o ficheiro de vídeo |
+| `fullscreen` | Sim/Não | Não | Pedir reprodução em ecrã inteiro (depende do leitor do teu sistema); opcional |
+
+### Ecrã: mostrar imagem
+
+| Propriedade | Valor |
+|----------|-------|
+| **Nome** | `splash_show_image` |
+| **Ícone** | 🖼️ |
+| **Categoria** | Jogo |
+
+Mostra um sprite em ecrã inteiro e põe o jogo em pausa até o jogador o fechar
+
+| Parâmetro | Tipo | Padrão | Notas |
+|-----------|------|---------|-------|
+| `image` | Sprite | — | Sprite a mostrar em ecrã inteiro |
+
+### Ecrã: mostrar texto
+
+| Propriedade | Valor |
+|----------|-------|
+| **Nome** | `splash_show_text` |
+| **Ícone** | 💬 |
+| **Categoria** | Jogo |
+
+Mostra uma mensagem e põe o jogo em pausa até o jogador a fechar
+
+| Parâmetro | Tipo | Padrão | Notas |
+|-----------|------|---------|-------|
+| `text` | Texto | — | Mensagem a mostrar |
+
 ---
 
 ## Outras Categorias
@@ -327,11 +399,13 @@ Mostrar uma mensagem
 - [Instância](Full-Action-Reference-Instance_pt) (12)
 - [Pontuação](Full-Action-Reference-Score_pt) (11)
 - [Sala](Full-Action-Reference-Room_pt) (13)
-- [Tempo](Full-Action-Reference-Timing_pt) (2)
+- [Tempo](Full-Action-Reference-Timing_pt) (8)
 - [Áudio](Full-Action-Reference-Audio_pt) (6)
 - [Controle](Full-Action-Reference-Control_pt) (19)
 - [Grade](Full-Action-Reference-Grid_pt) (4)
 - [Vistas](Full-Action-Reference-Views_pt) (2)
-- [Vista 3D](Full-Action-Reference-3D-View-Actions_pt) (4)
+- [Vista 3D](Full-Action-Reference-3D-View-Actions_pt) (16)
+- [Rede](Full-Action-Reference-Network-Actions_pt) (15)
+- [Partículas](Full-Action-Reference-Particles_pt) (8)
 
 [← Voltar à Referência Completa de Ações](Full-Action-Reference_pt)

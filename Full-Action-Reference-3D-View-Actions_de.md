@@ -4,6 +4,54 @@
 
 > **Automatisch generiert** aus der Aktionsregistrierung der IDE durch `tools/gen_action_reference.py` — nicht von Hand bearbeiten; führen Sie den Generator nach Änderungen an Aktionen erneut aus. Die Übersetzungen stammen aus `tools/action_ref_i18n.py`.
 
+### Schwerkraft anwenden
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `apply_gravity` |
+| **Symbol** | ⬇️ |
+| **Kategorie** | 3D-Ansicht |
+
+Kontinuierliche Fall- und Landephysik für die Block-World-Kamera – im Schritt-Ereignis einbinden (nicht in einem Ereignis für gehaltene Tasten), damit sie unabhängig von der Bewegungseingabe in jedem Bild läuft. Ohne Wirkung, solange der Parameter „Schwerkraft“ von „Block-World-Ansicht aktivieren“ nicht größer als 0 ist
+
+*Parameter:* keine
+
+### Block abbauen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `break_block` |
+| **Symbol** | ⛏️ |
+| **Kategorie** | 3D-Ansicht |
+
+Entfernt den Block, den die Kamera anvisiert – legt ihn außerdem ins Inventar der aufrufenden Instanz, wenn das Inventar von „Block-World-Ansicht aktivieren“ eingeschaltet ist, und verweigert den Abbau, wenn der Block geschützt ist („Blockschutz festlegen“) und der benötigte Block nicht im Inventar liegt
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `reach` | Zahl | `5` | Reichweite nach vorn, in Gitterzellen; optional |
+
+### Block-World-HUD zeichnen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `draw_block_world_hud` |
+| **Symbol** | 🧰 |
+| **Kategorie** | 3D-Ansicht |
+
+Zeichnet ein Fadenkreuz und eine Schnellzugriffsleiste (der gewählte Platz hervorgehoben, mit einer Anzahl pro Platz, sobald das Inventar aktiv ist) – aus dem Zeichnen-Ereignis des Spieler- bzw. Kameraobjekts aufrufen
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `slot_size` | Zahl | `40` | Breite und Höhe jedes Platzes der Schnellzugriffsleiste, in Pixeln; optional |
+| `gap` | Zahl | `6` | Abstand zwischen den Plätzen der Schnellzugriffsleiste, in Pixeln; optional |
+| `margin_bottom` | Zahl | `16` | Abstand zwischen der Schnellzugriffsleiste und dem unteren Bildschirmrand; optional |
+| `back_color` | Farbe | `#202020` | Füllfarbe eines nicht ausgewählten Platzes; optional |
+| `selected_color` | Farbe | `#ffd040` | Füllfarbe des aktuell ausgewählten Platzes; optional |
+| `border_color` | Farbe | `#ffffff` | Umrissfarbe aller Plätze; optional |
+| `text_color` | Farbe | `#ffffff` | Farbe der Blocktyp-Beschriftung auf jedem Platz; optional |
+| `crosshair_size` | Zahl | `12` | Breite und Höhe des Fadenkreuzes in der Mitte, in Pixeln; optional |
+| `crosshair_color` | Farbe | `#ffffff` | Farbe des Fadenkreuzes in der Mitte; optional |
+
 ### DOOM-HUD zeichnen
 
 | Eigenschaft | Wert |
@@ -53,6 +101,41 @@ Eine nach Norden ausgerichtete Minikarte der Wände des Raycast-Raums zeichnen, 
 | `back_color` | Farbe | `#101018` | Panelfarbe hinter der Karte; optional |
 | `wall_color` | Farbe | `#8080a0` | Farbe der Wandlinien; optional |
 | `player_color` | Farbe | `#ffd040` | Farbe der Kameramarkierung und ihrer Blickrichtungslinie; optional |
+| `mark_object` | Objekt | — | Zusätzlich jede Instanz dieses Objekts auf der Karte als Punkt anzeigen (leer = nur Wände und Spieler); optional |
+| `mark_color` | Farbe | `#40e0ff` | Farbe der Punkte von „Objekt markieren“; optional |
+| `mark_object_2` | Objekt | — | Ein zweites Objekt, das in einer eigenen Farbe als Punkt erscheint; optional |
+| `mark_color_2` | Farbe | `#ff5050` | Farbe der Punkte von „Objekt 2 markieren“; optional |
+
+### Block-World-Ansicht aktivieren
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `enable_block_world_view` |
+| **Symbol** | 🧱 |
+| **Kategorie** | 3D-Ansicht |
+
+Stellt den Raum als First-Person-Voxelansicht (eine einzelne Ebene) dar statt in der Draufsicht
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `enable` | Ja/Nein | Ja | Ein = Blockansicht aus der Ich-Perspektive; aus = normale Draufsicht |
+| `camera_object` | Objekt | — | Objekt, dessen Position + Blickwinkel die Kamera ist (leer = das Objekt, das diese Aktion ausführt); optional |
+| `z_layer` | Zahl | `0` | Welche Weltebene dargestellt wird (Phase 2a stellt genau eine Ebene dar – noch kein Blick nach oben/unten); optional |
+| `fov` | Zahl | `66` | Horizontales Sichtfeld in Grad; optional |
+| `render_distance` | Zahl | `20` | Maximale Strahllänge in Gitterzellen; optional |
+| `cell_size` | Zahl | `32` | Gitterzellengröße in Pixeln (passend zum Gitter, auf dem Blöcke gesetzt werden); optional |
+| `columns` | Zahl | `320` | Bildschirmspalten zum Raycasten (weniger = schneller/grobkörniger); optional |
+| `wall_color` | Farbe | `#8a8a8a` | Einfarbig, nur verwendet, wenn texturierte Blöcke aus sind; optional |
+| `floor_color` | Farbe | `#3a2f1c` | Einfarbiger Boden (Phase 2a hat noch keine Bodentexturierung); optional |
+| `ceiling_color` | Farbe | `#87CEEB` | Einfarbige Decke bzw. Himmel (Phase 2a hat noch keinen Himmel); optional |
+| `pitch` | Zahl | `0` | Grad nach oben (+) oder unten (−); 0 ist waagerecht; optional |
+| `wall_textured` | Ja/Nein | Ja | Aus erzwingt einfarbige Blöcke, auch wenn echte Texturen vorhanden sind; optional |
+| `top_cast_res` | Zahl | `4` | Texturdetail der Ober- und Unterseiten: gelesene Zeilen je N Bildschirmzeilen (höher = schneller und grober, 0 = einfarbiger Mittelwert statt Textur); optional |
+| `eye_height` | Zahl | `1.5` | Kamerahöhe über der Ebene, auf der sie steht, in Zellen (1,5 = ein zwei Blöcke hoher Körper – nötig, um die Oberseite eines Blocks auf der eigenen Ebene zu sehen und darauf zu steigen); optional |
+| `gravity` | Zahl | `0` | Beschleunigung nach unten in Zellen/Schritt² für die Aktion „Springen“ und für Schwerkraft/Fallen (Stufe 7a). 0 (Standard) behält das ursprüngliche sofortige Auftreten von „Bewegen mit Kollision“ ohne Springen bei; ein typischer Wert liegt bei etwa 0,04; optional |
+| `inventory` | Ja/Nein | Nein | Ein = „Block abbauen“ sammelt das Abgebaute ein und „Block setzen“ verbraucht daraus (Stufe 7c); aus (Standard) = unbegrenztes Bauen wie im Kreativmodus, unverändert wie vor Stufe 7c; optional |
+| `generate` | Ja/Nein | Nein | Ein = beim Erkunden wird rundherum prozedural hügeliges Gelände erzeugt (Stufe 7e), mit dem Startwert unten; aus (Standard) = es gibt nur von Hand gesetzte oder geladene Blöcke, unverändert wie vor Stufe 7e; optional |
+| `seed` | Zahl | `0` | Startwert für die Geländeerzeugung – derselbe Startwert erzeugt auf dieser Plattform immer dasselbe Gelände. Wird ignoriert, solange die Geländeerzeugung aus ist; optional |
 
 ### Raycast-Ansicht aktivieren
 
@@ -83,6 +166,125 @@ Den Raum als First-Person-3D-Ansicht im Doom/Wolfenstein-Stil (Wände, Himmel, B
 | `floor_cast_res` | Zahl | `4` | Boden-Downsampling (höher = schneller + grobkörniger); optional |
 | `viewport_height` | Zahl | `0` | Die 3D-Ansicht auf diese Pixelhöhe verkleinern (Letterbox) und das Band darunter für eine DOOM-Statusleiste reservieren (0 = volle Fensterhöhe, unverändert); optional |
 
+### Springen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `jump` |
+| **Symbol** | ⬆️ |
+| **Kategorie** | 3D-Ansicht |
+
+Gibt der Block-World-Kamera Geschwindigkeit nach oben – nur solange sie auf festem Boden steht (kein Doppel- oder Luftsprung). Erfordert eine eingestellte Schwerkraft („Block-World-Ansicht aktivieren“) und „Schwerkraft anwenden“ im Schritt-Ereignis, sonst kommt nichts wieder herunter
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `speed` | Zahl | `0.35` | Anfangsgeschwindigkeit nach oben, in Zellen/Schritt; optional |
+
+### Block-World laden
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `load_block_world` |
+| **Symbol** | 📂 |
+| **Kategorie** | 3D-Ansicht |
+
+Lädt eine vorbereitete Welt (von einem Generator gesetzte oder von Hand erstellte Blöcke) in den aktuellen Raum und ersetzt dabei die vorhandenen Blöcke
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `data_file` | Text | — | Pfad zu einer Block-World-JSON-Datei, relativ zum Projektordner (z. B. blocks/room1.json) |
+
+### Nach oben / unten schauen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `set_look_pitch` |
+| **Symbol** | 🔭 |
+| **Kategorie** | 3D-Ansicht |
+
+Neigt die Block-World-Ansicht nach oben oder unten
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `pitch` | Zahl | `0` | Grad nach oben (+) oder unten (−); 0 ist waagerecht |
+| `relative` | Ja/Nein | Nein | Ein = zum aktuellen Winkel addieren, für eine Blicksteuerung zum Gedrückthalten; aus = den Winkel direkt setzen; optional |
+
+### Bewegen mit Kollision
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `move_and_collide` |
+| **Symbol** | 🚶 |
+| **Kategorie** | 3D-Ansicht |
+
+Bewegt diesen Schritt, gegen das Blockgitter geprüft, mit automatischem Tritt (einen Block hoch steigen, beliebig tief fallen) – die z_layer der Kamera folgt mit, wenn dies die Block-World-Kamera ist
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `dx` | Zahl | `0` | Wie weit in diesem Schritt auf x bewegt wird, in Pixeln |
+| `dy` | Zahl | `0` | Wie weit in diesem Schritt auf y bewegt wird, in Pixeln |
+| `collide` | Ja/Nein | Ja | Aus ignoriert das Blockgitter vollständig (Fliegen/Fehlersuche); optional |
+
+### Block setzen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `place_block` |
+| **Symbol** | 🧱 |
+| **Kategorie** | 3D-Ansicht |
+
+Setzt einen Block in die leere Zelle, die die Kamera anvisiert – unbegrenzt, außer das Inventar von „Block-World-Ansicht aktivieren“ ist eingeschaltet; dann wird aus dem entnommen, was „Block abbauen“ eingesammelt hat
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `block` | Auswahl | `stone` | Welche Art von Block gesetzt wird; Auswahl: `brick`, `clay`, `coal_block`, `cobble`, `desert_sand`, `diamond_block`, `dirt`, `glass`, `gold_block`, `grass`, `gravel`, `ice`, `jungle_plank`, `leaves`, `mese_block`, `obsidian`, `pine_plank`, `sand`, `sandstone`, `snow`, `stone`, `water`, `wood_log`, `wood_plank`, `wool_black`, `wool_blue`, `wool_green`, `wool_red`, `wool_white`, `wool_yellow` |
+| `reach` | Zahl | `5` | Reichweite zum Bauen nach vorn, in Gitterzellen; optional |
+
+### Schnellleisten-Platz wählen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `select_hotbar_slot` |
+| **Symbol** | 🔢 |
+| **Kategorie** | 3D-Ansicht |
+
+Wählt, welcher Block in der Schnellzugriffsleiste ausgewählt ist, damit „Block setzen“ damit baut – dazu den Block-Parameter von „Block setzen“ auf den Ausdruck „hotbar_block“ setzen
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `index` | Zahl | `0` | Platznummer in der Schnellzugriffsleiste, umlaufend an beiden Enden |
+| `relative` | Ja/Nein | Nein | Ein = zur aktuellen Platznummer addieren, für ein Durchblättern mit [ ] oder dem Mausrad; aus = direkt dorthin springen; optional |
+
+### Blockschutz festlegen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `set_block_protection` |
+| **Symbol** | 🔒 |
+| **Kategorie** | 3D-Ansicht |
+
+Verlangt einen bestimmten Blocktyp im Inventar, bevor „Block abbauen“ einen gewählten Blocktyp entfernen darf – einmal pro geschütztem Typ aufrufen; erfordert das eingeschaltete Inventar von „Block-World-Ansicht aktivieren“, sonst ist die Bedingung nie erfüllbar
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `block_type` | Auswahl | `diamond_block` | Welcher Blocktyp geschützt wird; Auswahl: `brick`, `clay`, `coal_block`, `cobble`, `desert_sand`, `diamond_block`, `dirt`, `glass`, `gold_block`, `grass`, `gravel`, `ice`, `jungle_plank`, `leaves`, `mese_block`, `obsidian`, `pine_plank`, `sand`, `sandstone`, `snow`, `stone`, `water`, `wood_log`, `wood_plank`, `wool_black`, `wool_blue`, `wool_green`, `wool_red`, `wool_white`, `wool_yellow` |
+| `required_key` | Auswahl | `gold_block` | Welcher Blocktyp im Inventar liegen muss, um ihn abzubauen; Auswahl: `brick`, `clay`, `coal_block`, `cobble`, `desert_sand`, `diamond_block`, `dirt`, `glass`, `gold_block`, `grass`, `gravel`, `ice`, `jungle_plank`, `leaves`, `mese_block`, `obsidian`, `pine_plank`, `sand`, `sandstone`, `snow`, `stone`, `water`, `wood_log`, `wood_plank`, `wool_black`, `wool_blue`, `wool_green`, `wool_red`, `wool_white`, `wool_yellow` |
+
+### Blockbelohnung festlegen
+
+| Eigenschaft | Wert |
+|----------|-------|
+| **Name** | `set_block_reward` |
+| **Symbol** | 💎 |
+| **Kategorie** | 3D-Ansicht |
+
+Vergibt Punkte, wenn „Block abbauen“ einen gewählten Blocktyp erfolgreich entfernt – einmal pro belohntem Typ aufrufen (z. B. im Erstellen-Ereignis des Raums, direkt nach „Block-World-Ansicht aktivieren“). Ein abbaubarer Erz- oder Edelsteinblock: im Gelände platzieren, seine Belohnung eintragen, und das Abbauen vergibt die Punkte automatisch
+
+| Parameter | Typ | Standard | Hinweise |
+|-----------|------|---------|-------|
+| `block_type` | Auswahl | `diamond_block` | Welcher Blocktyp beim Abbauen Punkte gibt; Auswahl: `brick`, `clay`, `coal_block`, `cobble`, `desert_sand`, `diamond_block`, `dirt`, `glass`, `gold_block`, `grass`, `gravel`, `ice`, `jungle_plank`, `leaves`, `mese_block`, `obsidian`, `pine_plank`, `sand`, `sandstone`, `snow`, `stone`, `water`, `wood_log`, `wood_plank`, `wool_black`, `wool_blue`, `wool_green`, `wool_red`, `wool_white`, `wool_yellow` |
+| `points` | Zahl | `10` | Punkte je abgebautem Block dieses Typs |
+
 ### Blickwinkel setzen
 
 | Eigenschaft | Wert |
@@ -106,11 +308,13 @@ Die Blickrichtung der Instanz für eine Raycast-Kamera (First-Person) festlegen 
 - [Instanz](Full-Action-Reference-Instance_de) (12)
 - [Punkte](Full-Action-Reference-Score_de) (11)
 - [Raum](Full-Action-Reference-Room_de) (13)
-- [Zeitsteuerung](Full-Action-Reference-Timing_de) (2)
+- [Zeitsteuerung](Full-Action-Reference-Timing_de) (8)
 - [Audio](Full-Action-Reference-Audio_de) (6)
-- [Spiel](Full-Action-Reference-Game_de) (20)
+- [Spiel](Full-Action-Reference-Game_de) (25)
 - [Steuerung](Full-Action-Reference-Control_de) (19)
 - [Gitter](Full-Action-Reference-Grid_de) (4)
 - [Ansichten](Full-Action-Reference-Views_de) (2)
+- [Netzwerk](Full-Action-Reference-Network-Actions_de) (15)
+- [Partikel](Full-Action-Reference-Particles_de) (8)
 
 [← Zurück zur Vollständigen Aktionsreferenz](Full-Action-Reference_de)
