@@ -1,0 +1,57 @@
+# Teacher Resources for the PyGameMaker Tutorials
+
+*[Home](Home)*
+
+---
+
+Everything a teacher needs to run the in-app tutorials (**Help > Tutorials**) with a class: a printable **student handout**, a **worksheet** with self-check questions, and a **teacher guide** (timing, common mistakes, answer key, rubric, extension ideas) for each tutorial. English and French.
+
+## How to use this material
+
+1. Read the teacher guide of the lesson before class; do the build-along yourself once.
+2. Give students the handout (print the PDF, or let them open the wiki page next to the tutorial).
+3. Use the worksheet as an exit ticket or homework; the answers are in the teacher guide.
+4. Grade or discuss the finished project with the rubric at the end of the teacher guide.
+
+> INFO: The **beginner edition** of PyGameMaker only shows tutorials 1-4. To teach later lessons, switch the edition in the preferences before class.
+
+## Suggested sequence
+
+| Step | Tutorial | New ideas | Needs first | Time |
+| 1 | Getting Started | interface, sprite, object, room, F5 | nothing | 45 min |
+| 2 | First Game: Catch the Star | keyboard event, movement, collisions, score | 1 | 45-60 min |
+| 3 | Catch the Coins: Win and Lose | win and lose conditions, game over | 2 | 45 min |
+| 4 | Classic Pong | two players, bouncing, scoring | 2 | 45-60 min |
+| 5 | Breakout | parent objects, bricks, lives, Game Over | 2, 4 | 60-90 min |
+| 6 | Maze | walls, coins, exit | 2 | 45-60 min |
+| 7 | Sokoban | grid movement, pushing, level design | 2 | 45-60 min |
+| 8 | Platformer | gravity, jumping, lives | 2, 6 | 60 min |
+| 9 | Lunar Lander | weak gravity, thrust, landing | 8 | 45 min |
+| 10 | Turn-Based Multiplayer (file exchange) | two computers, shared folder, turns | 4 or 6 | 75-90 min, two sessions, lab setup |
+| 11-14 | 2.5D series: First Steps, Textures, Goals and Monsters, HUD and Minimap | first-person view, textures, billboards, HUD | 2, 6 | 45-60 min each |
+
+> TIP: Times are suggestions for a class doing the whole lesson; each teacher guide has a shortened variant for a 45-minute slot. Fast students can go on with the challenges printed on the handout.
+
+## Assessment
+
+Each teacher guide ends with a four-level rubric for the finished project and an answer key for the worksheet. A simple course-long approach: keep every student's project from lessons 1, 2, 4 and 6 in a folder and compare them at the end of term.
+
+
+## All resources
+
+| Tutorial | Student handout | Worksheet | Teacher guide |
+|---|---|---|---|
+| 01 getting started | [Student handout](Student-Handout-01-getting-started) | [Worksheet](Worksheet-01-getting-started) | [Teacher guide](Teacher-Guide-01-getting-started) |
+| 02 first game | [Student handout](Student-Handout-02-first-game) | [Worksheet](Worksheet-02-first-game) | [Teacher guide](Teacher-Guide-02-first-game) |
+| 03 pong | [Student handout](Student-Handout-03-pong) | [Worksheet](Worksheet-03-pong) | [Teacher guide](Teacher-Guide-03-pong) |
+| 04 breakout | [Student handout](Student-Handout-04-breakout) | [Worksheet](Worksheet-04-breakout) | [Teacher guide](Teacher-Guide-04-breakout) |
+| 05 sokoban | [Student handout](Student-Handout-05-sokoban) | [Worksheet](Worksheet-05-sokoban) | [Teacher guide](Teacher-Guide-05-sokoban) |
+| 06 maze | [Student handout](Student-Handout-06-maze) | [Worksheet](Worksheet-06-maze) | [Teacher guide](Teacher-Guide-06-maze) |
+| 07 platformer | [Student handout](Student-Handout-07-platformer) | [Worksheet](Worksheet-07-platformer) | [Teacher guide](Teacher-Guide-07-platformer) |
+| 08 lunar lander | [Student handout](Student-Handout-08-lunar-lander) | [Worksheet](Worksheet-08-lunar-lander) | [Teacher guide](Teacher-Guide-08-lunar-lander) |
+| 09 catch the coins | [Student handout](Student-Handout-09-catch-the-coins) | [Worksheet](Worksheet-09-catch-the-coins) | [Teacher guide](Teacher-Guide-09-catch-the-coins) |
+| 10 file exchange multiplayer | [Student handout](Student-Handout-10-file-exchange-multiplayer) | [Worksheet](Worksheet-10-file-exchange-multiplayer) | [Teacher guide](Teacher-Guide-10-file-exchange-multiplayer) |
+| 11 raycast first steps | [Student handout](Student-Handout-11-raycast-first-steps) | [Worksheet](Worksheet-11-raycast-first-steps) | [Teacher guide](Teacher-Guide-11-raycast-first-steps) |
+| 12 raycast textures | [Student handout](Student-Handout-12-raycast-textures) | [Worksheet](Worksheet-12-raycast-textures) | [Teacher guide](Teacher-Guide-12-raycast-textures) |
+| 13 raycast goals monsters | [Student handout](Student-Handout-13-raycast-goals-monsters) | [Worksheet](Worksheet-13-raycast-goals-monsters) | [Teacher guide](Teacher-Guide-13-raycast-goals-monsters) |
+| 14 raycast hud minimap | [Student handout](Student-Handout-14-raycast-hud-minimap) | [Worksheet](Worksheet-14-raycast-hud-minimap) | [Teacher guide](Teacher-Guide-14-raycast-hud-minimap) |
