@@ -16,7 +16,7 @@ Les objets sont les éléments de base de votre jeu. Ils représentent tout, des
 2. Clic droit sur **Objets** > **Créer un objet**
 
 ![L'Éditeur d'Objets : une liste d'événements à gauche (Create, Step,
-plusieurs événements de Collision, Keyboard, No More Lives, Game Start),
+plusieurs événements de Collision, Keyboard, Plus de vies, Début du jeu),
 les propriétés de l'objet (sprite, parent, Visible/Persistent/Solid) à
 droite, et les onglets Liste d'Événements / Blockly / Éditeur de Code qui
 changent la façon d'écrire les actions de chaque
@@ -45,10 +45,10 @@ Les événements sont des déclencheurs qui provoquent l'exécution d'actions.
 
 | Événement | Quand il se déclenche |
 |-----------|----------------------|
-| **Create** | Une fois quand une instance est créée |
-| **Destroy** | Quand l'instance est détruite |
-| **Step** | À chaque frame du jeu (60 fois par seconde) |
-| **Draw** | Pendant la phase de dessin |
+| **Création** | Une fois quand une instance est créée |
+| **Destruction** | Quand l'instance est détruite |
+| **Étape** | À chaque frame du jeu (60 fois par seconde) |
+| **Dessin** | Pendant la phase de dessin |
 | **Alarm [0-11]** | Quand un minuteur atteint zéro |
 
 ### Événements clavier

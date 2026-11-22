@@ -23,12 +23,12 @@ Entender cuándo se disparan los eventos ayuda a crear un comportamiento
 de juego predecible (verificado contra el bucle principal en
 `runtime/game_runner.py`):
 
-1. **Begin Step** — Inicio del fotograma
-2. **Alarm** — Todas las alarmas activadas cuentan regresivamente y se disparan
-3. **Step** (y **Keyboard (mantenida)**) — Lógica principal del juego,
+1. **Inicio del paso** — Inicio del fotograma
+2. **Alarma** — Todas las alarmas activadas cuentan regresivamente y se disparan
+3. **Paso** (y **Keyboard (mantenida)**) — Lógica principal del juego,
    luego comprobaciones continuas de teclas mantenidas para la misma
    instancia
-4. **Keyboard Press/Release, Mouse** — Los eventos de entrada
+4. **Tecla pulsada/Release, Mouse** — Los eventos de entrada
    acumulados para este fotograma se procesan (esto ocurre *después*
    de Step, no antes — el código en Step reacciona a las teclas que ya
    estaban presionadas al *inicio* del fotograma, no a las presionadas
@@ -36,8 +36,8 @@ de juego predecible (verificado contra el bucle principal en
 5. **Movimiento, luego Colisión** — Se aplica la física (gravedad/
    fricción/hspeed/vspeed), luego se detectan las colisiones y se
    disparan sus eventos
-6. **End Step** (y **Destroy**) — Después de las colisiones
-7. **Draw** — Fase de renderizado
+6. **Fin del paso** (y **Destrucción**) — Después de las colisiones
+7. **Dibujo** — Fase de renderizado
 
 ---
 
@@ -52,9 +52,9 @@ proyecto.
 
 | Preset | Eventos Incluidos |
 |--------|-------------------|
-| **Principiante** (19 eventos) | Create, Step, Keyboard (mantenida), Keyboard \<Sin Tecla\>, Collision, Begin Step, End Step, Alarm, Draw, Draw GUI, Room Start, Room End, Game Start, Game End, Outside Room, Intersect Boundary, No More Lives, No More Health, Animation End |
-| **Intermedio** (21 eventos) | + Destroy, Keyboard Press |
-| **Completo** (solo Edición Desarrollo, 23 eventos) | + Keyboard Release, Mouse |
+| **Principiante** (19 eventos) | Create, Step, Keyboard (mantenida), Keyboard \<Sin Tecla\>, Collision, Inicio del paso, Fin del paso, Alarm, Draw, Dibujo de la interfaz, Inicio de la sala, Fin de la sala, Inicio del juego, Fin del juego, Fuera de la sala, Toca el borde de la sala, Sin vidas, Sin salud, Fin de la animación |
+| **Intermedio** (21 eventos) | + Destroy, Tecla pulsada |
+| **Completo** (solo Edición Desarrollo, 23 eventos) | + Tecla soltada, Mouse |
 
 ---
 
