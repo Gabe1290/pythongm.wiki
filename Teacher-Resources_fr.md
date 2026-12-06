@@ -58,3 +58,17 @@ Chaque guide se termine par une grille à quatre niveaux pour le projet terminé
 | 14 raycast hud minimap | [Fiche élève](Student-Handout-14-raycast-hud-minimap_fr) | [Feuille d'exercices](Worksheet-14-raycast-hud-minimap_fr) | [Corrigé](Answer-Key-14-raycast-hud-minimap_fr) | [Guide de l'enseignant](Teacher-Guide-14-raycast-hud-minimap_fr) |
 | 15 fruit fusion | [Fiche élève](Student-Handout-15-fruit-fusion_fr) | [Feuille d'exercices](Worksheet-15-fruit-fusion_fr) | [Corrigé](Answer-Key-15-fruit-fusion_fr) | [Guide de l'enseignant](Teacher-Guide-15-fruit-fusion_fr) |
 | 16 fruit basket | [Fiche élève](Student-Handout-16-fruit-basket_fr) | [Feuille d'exercices](Worksheet-16-fruit-basket_fr) | [Corrigé](Answer-Key-16-fruit-basket_fr) | [Guide de l'enseignant](Teacher-Guide-16-fruit-basket_fr) |
+
+## Labyrinthe 3, niveau par niveau
+
+Un cours construit sur l'exemple `maze_3` : [Labyrinthe 3, niveau par niveau](Course-maze-3_fr)
+
+| Leçon | Fiche élève | Feuille d'exercices | Corrigé | Guide de l'enseignant |
+|---|---|---|---|---|
+| Labyrinthe 3 — Leçon 1 : La salle de départ | [Fiche élève](Student-Handout-maze-3-01-start-room_fr) | [Feuille d'exercices](Worksheet-maze-3-01-start-room_fr) | [Corrigé](Answer-Key-maze-3-01-start-room_fr) | [Guide de l'enseignant](Teacher-Guide-maze-3-01-start-room_fr) |
+| Labyrinthe 3 — Leçon 2 : Se déplacer sur une grille, murs et parents | [Fiche élève](Student-Handout-maze-3-02-level1-grid-walls_fr) | [Feuille d'exercices](Worksheet-maze-3-02-level1-grid-walls_fr) | [Corrigé](Answer-Key-maze-3-02-level1-grid-walls_fr) | [Guide de l'enseignant](Teacher-Guide-maze-3-02-level1-grid-walls_fr) |
+| Labyrinthe 3 — Leçon 3 : Score, arrivée et contrôleur du jeu | [Fiche élève](Student-Handout-maze-3-03-level1-score-goal_fr) | [Feuille d'exercices](Worksheet-maze-3-03-level1-score-goal_fr) | [Corrigé](Answer-Key-maze-3-03-level1-score-goal_fr) | [Guide de l'enseignant](Teacher-Guide-maze-3-03-level1-score-goal_fr) |
+| Labyrinthe 3 — Leçon 4 : Des portes qui s'ouvrent toutes seules | [Fiche élève](Student-Handout-maze-3-04-level2-doors_fr) | [Feuille d'exercices](Worksheet-maze-3-04-level2-doors_fr) | [Corrigé](Answer-Key-maze-3-04-level2-doors_fr) | [Guide de l'enseignant](Teacher-Guide-maze-3-04-level2-doors_fr) |
+| Labyrinthe 3 — Leçon 5 : Les monstres | [Fiche élève](Student-Handout-maze-3-05-level3-monsters_fr) | [Feuille d'exercices](Worksheet-maze-3-05-level3-monsters_fr) | [Corrigé](Answer-Key-maze-3-05-level3-monsters_fr) | [Guide de l'enseignant](Teacher-Guide-maze-3-05-level3-monsters_fr) |
+| Labyrinthe 3 — Leçon 6 : Les plaques et les bombes | [Fiche élève](Student-Handout-maze-3-06-level4-bombs_fr) | [Feuille d'exercices](Worksheet-maze-3-06-level4-bombs_fr) | [Corrigé](Answer-Key-maze-3-06-level4-bombs_fr) | [Guide de l'enseignant](Teacher-Guide-maze-3-06-level4-bombs_fr) |
+| Labyrinthe 3 — Leçon 7 : Pousser des rochers dans des trous | [Fiche élève](Student-Handout-maze-3-07-level5-blocks_fr) | [Feuille d'exercices](Worksheet-maze-3-07-level5-blocks_fr) | [Corrigé](Answer-Key-maze-3-07-level5-blocks_fr) | [Guide de l'enseignant](Teacher-Guide-maze-3-07-level5-blocks_fr) |
