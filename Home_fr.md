@@ -102,7 +102,7 @@ Déclencheurs qui exécutent des actions lorsque des conditions spécifiques se 
 Consultez la [Référence des Événements](Event-Reference_fr) pour la documentation complète.
 
 ### Actions
-Opérations effectuées quand les événements se déclenchent. **188** actions intégrées pour:
+Opérations effectuées quand les événements se déclenchent. **189** actions intégrées pour:
 - Mouvement et physique
 - Dessin et sprites
 - Score, vies et santé
@@ -194,6 +194,7 @@ nom_du_projet/
 - [Extensions](Extensions_fr) - Actions et moteurs de rendu additionnels (comment la Vue 3D, le Réseau, le Multijoueur par échange de fichiers et la micro:bit sont fournis)
 
 ### Guides
+- [Éditeur web](Web-Editor_fr) - PyGameMaker dans un navigateur, rien à installer (niveaux junior et débutant)
 - [Éditeur d'Objets](Editeur_Objets_fr) - Travailler avec les objets de jeu
 - [Éditeur de Salles](Editeur_Salles_fr) - Concevoir des niveaux
 - [Éditeur de Sprites](Sprite-Editor_fr) - Dessiner et animer des sprites

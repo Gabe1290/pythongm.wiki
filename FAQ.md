@@ -80,6 +80,74 @@ pip install -r requirements.txt --force-reinstall
 
 ---
 
+## Updates
+
+### How do I know a new version is out?
+
+From the release after 1.6.3, a downloaded PyGameMaker checks once a day whether a newer release
+exists. If one does, a yellow bar appears at the top of the window: **PyGameMaker X is
+available.** It is not a pop-up, so it never interrupts a lesson. Its buttons:
+
+- **What's new** opens the release notes.
+- **Install** (Windows and Linux) downloads the new version, checks it, and puts it in place of
+  the old one. See *How does Install work?* below.
+- **Download** appears instead of Install on macOS, and when PyGameMaker's folder is read-only
+  (for example a shared install the user can't write to): it downloads the new version and you
+  replace the old file with the new one.
+- **Later** hides the bar until the next start.
+- **Skip this version** stops the automatic check from offering this version; a later one is
+  offered again.
+
+A new release is only announced **48 hours after it is published**, so that a faulty release
+can be withdrawn before anyone is told about it.
+
+You can also ask at any time with **Help → Check for Updates…**. It answers straight away
+(new version, "You have the latest version", or "Couldn't reach GitHub") and ignores the
+48 hours and any skipped version.
+
+Version 1.6.3 and earlier have no update check: download the new version once by hand.
+
+### How does Install work?
+
+Nothing is ever installed without asking: **Install** is a button the user clicks. Then:
+
+1. The new version is downloaded next to the program and its size and checksum are verified
+   against the release. A progress window shows the download; **Cancel** stops it and removes
+   the partial file.
+2. The new version **starts itself once in the background** (no window) to prove it works on this
+   machine. If it doesn't, it is deleted and your current version stays exactly as it was.
+3. Only then does it replace the program file. The previous version is kept next to it as
+   `PyGameMaker.old.exe` (Windows) / `PyGameMaker.old` (Linux) until the new version has run for
+   10 seconds; then it is deleted. **If the new version crashes on its first start**, the `.old`
+   file is kept for good and **Help → Check for Updates…** says so: to go back, delete the new
+   file and rename the `.old` one.
+4. PyGameMaker asks **Restart Now** or **Later**. Restart Now closes the IDE the normal way, so
+   it still asks about an unsaved project (and **Cancel** there cancels the restart), then opens
+   the new version. With **Later**, the new version starts the next time you open PyGameMaker.
+
+### What does the update check send?
+
+One request for the file `latest.json` from the project's GitHub releases page, carrying only the
+PyGameMaker version (`User-Agent: PyGameMaker/1.7.0`). No machine name, user name, language,
+project or school information is sent, and nothing is sent anywhere else. Without internet
+access the check fails silently and tries again the next day.
+
+### How do I switch the update check off?
+
+Any one of these is enough:
+
+| Where | How | Good for |
+|---|---|---|
+| The IDE | **Tools → Preferences → Advanced → Updates**: untick *Check for updates at startup* | One person |
+| An environment variable | `PYGM_NO_UPDATE_CHECK=1` | A login script |
+| A file next to the program | An empty file named `pygamemaker-no-updates` in the same folder as `PyGameMaker.exe` / `PyGameMaker` | **Classrooms:** one file per machine, survives accounts that are reset at logout, no settings to edit |
+
+**Help → Check for Updates…** still works when the automatic check is off, because the user
+asked. Copies run from the source code (`python main.py`) never check automatically; use
+`git pull` there.
+
+---
+
 ## Projects
 
 ### Where are my projects saved?
