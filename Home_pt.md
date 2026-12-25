@@ -40,7 +40,7 @@ Veja o [Guia de Predefinições](Preset-Guide_pt) para uma visão completa do si
 | **Vista 2.5D / Primeira pessoa** | Renderização raycast opcional no estilo Doom/Wolfenstein — veja [Vista 3D](3D-View_pt) |
 | **Simulador de micro:bit** | Uma BBC micro:bit simulada no seu jogo — tela de LEDs, botões, sensores, som e rádio — veja [micro:bit](Microbit_pt) |
 | **Multijogador LAN** | Hospede ou entre em um jogo na rede local, variáveis compartilhadas e avatares em rede — veja [Rede](Network_pt) |
-| **Multijogador por troca de arquivos** | Multijogador por turnos por meio de uma unidade compartilhada — funciona mesmo quando um firewall escolar bloqueia as conexões diretas, veja [File Exchange Multiplayer](FileExchange) (em inglês) |
+| **Multijogador por troca de arquivos** | Multijogador por turnos por meio de uma unidade compartilhada — funciona mesmo quando um firewall escolar bloqueia as conexões diretas, veja [Multijogador por troca de arquivos](FileExchange_pt) |
 | **Exportação Multi-Plataforma** | Windows EXE, app macOS, HTML5, Linux, Kivy (móvel/desktop) |
 | **Gestão de Recursos** | Sprites, sons, fundos, fontes e salas |
 | **Interface Multilingue** | Inglês, Francês, Alemão, Italiano, Espanhol, Português, Esloveno, Ucraniano, Russo |
@@ -186,10 +186,15 @@ nome_projeto/
 - [Vista 3D](3D-View_pt) - Renderização em primeira pessoa no estilo Doom (raycast)
 - [Rede](Network_pt) - Multijogador LAN: hospedar/entrar, variáveis compartilhadas, avatares em rede
 - [micro:bit](Microbit_pt) - Uma BBC micro:bit simulada: tela de LEDs, botões, sensores, som, rádio
-- [File Exchange Multiplayer](FileExchange) (em inglês) - Multijogador por turnos por meio de uma unidade compartilhada, compatível com firewall
+- [Multijogador por troca de arquivos](FileExchange_pt) - Multijogador por turnos por meio de uma unidade compartilhada, compatível com firewall
 - [Extensões](Extensions_pt) - Ações e renderizadores adicionais (como a Vista 3D, a Rede, o File Exchange Multiplayer e o micro:bit são distribuídos)
 
 ### Guias
+- [Editor web](Web-Editor_pt) - PyGameMaker em um navegador web, nada para instalar (níveis Junior e Iniciante)
+- [Labirinto 3, nível a nível](Course-maze-3_pt) e [Labirinto 3 com Blockly](Course-maze-3-blockly_pt) - Um curso de sete lições sobre o exemplo «Labirinto — Nível 3» (as lições existem em inglês e em francês)
+- [Edição Junior: ficha do aluno](Junior-Student-Handout_pt) e [guia do professor](Junior-Teacher-Guide_pt) - Usar a edição Junior simplificada com alunos de 8 a 9 anos
+- [Lição Junior: Meu primeiro labirinto](Junior-Maze-Lesson-Student_pt) e [guia do professor](Junior-Maze-Lesson-Teacher_pt) - Uma lição de 90 minutos que termina com um jogo exportado num único arquivo HTML
+- [Lição Junior: Labirinto do tesouro](Junior-Treasure-Lesson-Student_pt) e [guia do professor](Junior-Treasure-Lesson-Teacher_pt) - Uma segunda lição de labirinto de 90 minutos: portas, chaves, gemas e bombas, exportada num único arquivo HTML
 - [Editor de Objetos](Editor_Objetos_pt) - Trabalhar com objetos do jogo
 - [Editor de Salas](Editor_Salas_pt) - Projetar níveis
 - [Editor de Sprites](Sprite-Editor_pt) - Desenhar e animar sprites

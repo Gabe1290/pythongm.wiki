@@ -40,7 +40,7 @@ Glejte [Vodnik po Prednastavitvah](Preset-Guide_sl) za popoln pregled sistema pr
 | **Pogled 2.5D / Prva oseba** | Izbirno izrisovanje raycast v slogu Doom/Wolfenstein — glejte [Pogled 3D](3D-View_sl) |
 | **Simulator micro:bit** | Simuliran BBC micro:bit v vaši igri — zaslon LED, gumbi, tipala, zvok in radio — glejte [micro:bit](Microbit_sl) |
 | **Večigralska igra prek LAN** | Gostite igro ali se ji pridružite v lokalnem omrežju, skupne spremenljivke in omrežni avatarji — glejte [Omrežje](Network_sl) |
-| **Večigralska igra z izmenjavo datotek** | Potezna večigralska igra prek skupnega pogona — deluje tudi, ko šolski požarni zid blokira neposredne povezave, glejte [File Exchange Multiplayer](FileExchange) (v angleščini) |
+| **Večigralska igra z izmenjavo datotek** | Potezna večigralska igra prek skupnega pogona — deluje tudi, ko šolski požarni zid blokira neposredne povezave, glejte [Večigralstvo z izmenjavo datotek](FileExchange_sl) |
 | **Večplatformni Izvoz** | Windows EXE, aplikacija macOS, HTML5, Linux, Kivy (mobilno/namizno) |
 | **Upravljanje Virov** | Sprite-i, zvoki, ozadja, pisave in sobe |
 | **Večjezični Vmesnik** | Angleščina, Francoščina, Nemščina, Italijanščina, Španščina, Portugalščina, Slovenščina, Ukrajinščina, Ruščina |
@@ -186,10 +186,15 @@ ime_projekta/
 - [Pogled 3D](3D-View_sl) - Prvoosebno izrisovanje v slogu Doom (raycast)
 - [Omrežje](Network_sl) - Večigralska igra prek LAN: gostiti/pridružiti se, skupne spremenljivke, omrežni avatarji
 - [micro:bit](Microbit_sl) - Simuliran BBC micro:bit: zaslon LED, gumbi, tipala, zvok, radio
-- [File Exchange Multiplayer](FileExchange) (v angleščini) - Potezna večigralska igra prek skupnega pogona, prijazna požarnim zidovom
+- [Večigralstvo z izmenjavo datotek](FileExchange_sl) - Potezna večigralska igra prek skupnega pogona, prijazna požarnim zidovom
 - [Razširitve](Extensions_sl) - Dodatne akcije in izrisovalniki (kako se distribuirajo Pogled 3D, Omrežje, File Exchange Multiplayer in micro:bit)
 
 ### Vodniki
+- [Spletni urejevalnik](Web-Editor_sl) - PyGameMaker v spletnem brskalniku, nič za namestiti (stopnji Junior in Začetnik)
+- [Labirint 3, stopnja za stopnjo](Course-maze-3_sl) in [Labirint 3 z Blocklyjem](Course-maze-3-blockly_sl) - Tečaj v sedmih lekcijah na primeru »Labirint — Stopnja 3« (lekcije so v angleščini in francoščini)
+- [Izdaja Junior: list za učence](Junior-Student-Handout_sl) in [vodnik za učitelje](Junior-Teacher-Guide_sl) - Uporaba poenostavljene izdaje Junior z učenci, starimi 8 do 9 let
+- [Lekcija Junior: Moj prvi labirint](Junior-Maze-Lesson-Student_sl) in [vodnik za učitelje](Junior-Maze-Lesson-Teacher_sl) - 90-minutna lekcija, ki se konča z igro, izvoženo v eno datoteko HTML
+- [Lekcija Junior: Labirint z zakladom](Junior-Treasure-Lesson-Student_sl) in [vodnik za učitelje](Junior-Treasure-Lesson-Teacher_sl) - Druga 90-minutna lekcija o labirintu: vrata, ključi, dragulji in bombe, izvoz v eno datoteko HTML
 - [Urejevalnik Objektov](Urejevalnik_Objektov_sl) - Delo z igralnimi objekti
 - [Urejevalnik Sob](Urejevalnik_Sob_sl) - Oblikovanje nivojev
 - [Urejevalnik Sprite-ov](Sprite-Editor_sl) - Risanje in animiranje sprite-ov
